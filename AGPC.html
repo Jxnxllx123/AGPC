@@ -1,0 +1,897 @@
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+    
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+<link rel="stylesheet" href="CSS/global.css">
+<link href="CSS/style.css" type="text/css" rel="stylesheet">
+<link rel="stylesheet" href="CSS/agpc.css">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+<script src="utils.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+</head>
+
+<body class="agpc-page">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg myNav">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+    
+            <a class="navbar-brand d-flex align-items-center customlink" href="index.html">
+                <img src="Images/agpc-logo-new-a3-crop_orig.jpg" class="navbar-logo" alt="Logo">
+                <span class="navbar-text"
+                      data-en="Abundant Grace Presbyterian Church"
+                      data-zh="嘉恩堂长老会">
+                    Abundant Grace Presbyterian Church
+                </span>
+            </a>
+    
+            <div class="d-flex align-items-center">
+    
+                <button class="navbar-toggler me-3" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+    
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+    
+                        <li class="nav-item">
+                            <a class="nav-link" href="Visit-Us.html"
+                               data-en="Visit Us" data-zh="来访我们">Visit Us</a>
+                        </li>
+    
+                        <li class="nav-item">
+                            <a class="nav-link" href="Sermons.html"
+                               data-en="Sermons" data-zh="讲道">Sermons</a>
+                        </li>
+    
+                        <li class="nav-item">
+                            <a class="nav-link" href="Events.html"
+                               data-en="Events" data-zh="活动">Events</a>
+                        </li>
+    
+                        <li class="nav-item">
+                            <a class="nav-link" href="Give.html"
+                               data-en="Give" data-zh="奉献">Give</a>
+                        </li>
+    
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false" data-en="About Us" data-zh="关于我们">About Us</a>
+                            <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="AGPC.html" data-en="AGPC" data-zh="嘉恩堂">AGPC</a></li>
+                            <li><a class="dropdown-item" href="Ministries.html" data-en="Ministries" data-zh="事工">Ministries</a></li>
+                            <li><a class="dropdown-item" href="Connect.html" data-en="Connect" data-zh="联系我们">Connect</a></li>
+                            </ul>
+                        </li>
+    
+                        <li class="nav-item">
+                            <button
+                                class="lang-toggle"
+                                id="languageToggle"
+                                type="button"
+                                aria-label="Switch language"
+                                aria-pressed="false"
+                            >
+                                <span class="lang-toggle-option" data-lang="en">EN</span>
+                                <span class="lang-toggle-option" data-lang="zh">中文</span>
+                                <span class="lang-toggle-slider" aria-hidden="true"></span>
+                            </button>
+                        </li>
+    
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- HERO -->
+    <section class="agpc-hero">
+        <div class="container agpc-hero-content">
+    
+            <div class="agpc-hero-eyebrow">
+                <span class="agpc-hero-eyebrow-line"></span>
+                <span data-en="GET TO KNOW US"
+                      data-zh="认识我们">
+                    GET TO KNOW US
+                </span>
+                <span class="agpc-hero-eyebrow-line"></span>
+            </div>
+    
+            <h1 data-en="About AGPC"
+                data-zh="关于嘉恩堂">
+                About AGPC
+            </h1>
+    
+            <p data-en="Learn more about our church, vision, mission and leadership"
+               data-zh="了解我们的教会、异象、使命与领袖团队">
+                Learn more about our church, vision, mission and leadership
+            </p>
+    
+        </div>
+    </section>
+    
+    <!-- WHO WE ARE -->
+    <section class="py-5 agpc-intro">
+        <div class="container">
+    
+            <div class="row align-items-center g-4">
+    
+                <div class="col-md-6">
+    
+                    <h2 data-en="Who We Are" data-zh="我们是谁">
+                        Who We Are
+                    </h2>
+    
+                    <p data-en="We are a Presbyterian church in Singapore, a Christ-centered community committed to worship, discipleship, and mission."
+                       data-zh="我们是新加坡的长老会教会，以基督为中心，致力于敬拜、门徒训练与宣教。">
+                        We are a Presbyterian church in Singapore, a Christ-centered community committed to worship, discipleship, and mission.
+                    </p>
+    
+                    <p data-en="We affirm the historic Christian faith expressed in the Apostles’ Creed and Reformed tradition."
+                       data-zh="我们持守《使徒信经》所表达的历史性基督教信仰及改革宗传统。">
+                        We affirm the historic Christian faith expressed in the Apostles’ Creed and Reformed tradition.
+                    </p>
+    
+                    <p class="text-muted small mt-2"
+                       data-en="Member church of The Presbyterian Church in Singapore"
+                       data-zh="新加坡长老会的成员教会">
+                        Member church of The Presbyterian Church in Singapore
+                    </p>
+    
+                </div>
+    
+                <div class="col-md-6">
+                    <img src="Images/AGPC/church camp 2026.jpeg" class="img-fluid intro-image" alt="Abundant Grace Presbyterian Church">
+                </div>
+    
+            </div>
+        </div>
+    </section>
+    
+    
+    <!-- FOUNDATION -->
+    <section class="agpc-foundation text-center">
+        <div class="container">
+    
+            <p class="section-eyebrow"
+               data-en="WHAT WE BELIEVE"
+               data-zh="我们的信仰">
+                WHAT WE BELIEVE
+            </p>
+    
+            <h2 data-en="Our Foundation"
+                data-zh="我们的根基">
+                Our Foundation
+            </h2>
+    
+            <p class="foundation-intro"
+               data-en="The beliefs and principles that guide our church."
+               data-zh="引导我们教会的信仰与原则。">
+                The beliefs and principles that guide our church.
+            </p>
+    
+            <div class="foundation-grid">
+    
+                <div class="foundation-item">
+                    <span class="foundation-number">01</span>
+                    <h5 data-en="Presbyterian Identity"
+                        data-zh="长老会传统">
+                        Presbyterian Identity
+                    </h5>
+                    <p data-en="Rooted in Reformed tradition."
+                       data-zh="扎根于改革宗传统。">
+                        Rooted in Reformed tradition.
+                    </p>
+                </div>
+    
+                <div class="foundation-item">
+                    <span class="foundation-number">02</span>
+                    <h5 data-en="Bible Authority"
+                        data-zh="圣经权威">
+                        Bible Authority
+                    </h5>
+                    <p data-en="The Bible is the Word of God."
+                       data-zh="圣经是上帝的话语。">
+                        The Bible is the Word of God.
+                    </p>
+                </div>
+    
+                <div class="foundation-item">
+                    <span class="foundation-number">03</span>
+                    <h5 data-en="Reformed Tradition"
+                        data-zh="改革宗传统">
+                        Reformed Tradition
+                    </h5>
+                    <p data-en="Historic Christian doctrine."
+                       data-zh="历史性的基督教教义。">
+                        Historic Christian doctrine.
+                    </p>
+                </div>
+    
+                <div class="foundation-item">
+                    <span class="foundation-number">04</span>
+                    <h5 data-en="Church Governance"
+                        data-zh="教会治理">
+                        Church Governance
+                    </h5>
+                    <p data-en="Led by pastors, elders, and deacons."
+                       data-zh="由牧师、长老与执事治理。">
+                        Led by pastors, elders, and deacons.
+                    </p>
+                </div>
+    
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- CHURCH CONSTITUTION -->
+    <section class="agpc-resource agpc-constitution">
+        <div class="container">
+    
+            <div class="constitution-content">
+    
+                <p class="section-eyebrow"
+                   data-en="OUR GOVERNING DOCUMENT"
+                   data-zh="我们的治理文件">
+                    OUR GOVERNING DOCUMENT
+                </p>
+    
+                <h2 data-en="Church Constitution"
+                    data-zh="教会法规">
+                    Church Constitution
+                </h2>
+    
+                <p class="constitution-description"
+                   data-en="Learn more about the governance, beliefs, and constitution of our church."
+                   data-zh="了解本教会的信仰与法规。">
+                    Learn more about the governance, beliefs, and constitution of our church.
+                </p>
+    
+                <a href="agpc_constitution_2021__english_and_chinese_.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="agpc-visit-link">
+                    <span data-en="VIEW CONSTITUTION"
+                          data-zh="查看章程">
+                        VIEW CONSTITUTION
+                    </span>
+                    <i class="bi bi-arrow-up-right"
+                       aria-hidden="true"></i>
+                </a>
+    
+            </div>
+    
+            <div class="constitution-bottom-line" aria-hidden="true"></div>
+    
+        </div>
+    </section>
+
+    
+    <!-- VISION + MISSION + VALUES -->
+    <section id="vision-mission" class="info-section">
+    
+        <div class="container">
+    
+            <div class="vision-heading">
+                <p class="section-eyebrow"
+                   data-en="OUR PURPOSE"
+                   data-zh="我们的宗旨">
+                    OUR PURPOSE
+                </p>
+    
+                <h2 data-en="Vision, Mission & Values"
+                    data-zh="异象、使命与价值观">
+                    Vision, Mission & Values
+                </h2>
+    
+                <p class="vision-intro"
+                   data-en="The vision that guides us, the mission that sends us, and the values that shape our life together."
+                   data-zh="引导我们的异象、差遣我们的使命，以及塑造我们共同生活的价值观。">
+                    The vision that guides us, the mission that sends us, and the values that shape our life together.
+                </p>
+            </div>
+    
+            <div class="vision-grid">
+    
+                <!-- VISION -->
+                <article class="info-card">
+    
+                    <div class="info-icon">
+                        <i class="bi bi-eye" aria-hidden="true"></i>
+                    </div>
+    
+                    <p class="info-card-label"
+                       data-en="01 — OUR DIRECTION"
+                       data-zh="01 — 我们的方向">
+                        01 — OUR DIRECTION
+                    </p>
+    
+                    <h3 data-en="Our Vision"
+                        data-zh="我们的异象">
+                        Our Vision
+                    </h3>
+    
+                    <div class="info-card-copy">
+                        <p data-en="To establish a church that glorifies God, to worship God with sincerity and truth."
+                           data-zh="建立一间荣耀上帝的教会，以真情和真理敬拜上帝。">
+                            To establish a church that glorifies God, to worship God with sincerity and truth.
+                        </p>
+    
+                        <p data-en="Teaching truth based on the Bible, and fellowship with one another through love and mutual assistance."
+                           data-zh="以圣经为根据教导真理、以互爱和互助彼此团契。">
+                            Teaching truth based on the Bible, and fellowship with one another through love and mutual assistance.
+                        </p>
+    
+                        <p data-en="Care for the community with love and compassion, and spread the gospel through preaching and life."
+                           data-zh="以慈爱和怜悯关怀社区、以宣道和生命广传福音。">
+                            Care for the community with love and compassion, and spread the gospel through preaching and life.
+                        </p>
+                    </div>
+    
+                </article>
+    
+                <!-- MISSION -->
+                <article class="info-card">
+    
+                    <div class="info-icon">
+                        <i class="bi bi-bullseye" aria-hidden="true"></i>
+                    </div>
+    
+                    <p class="info-card-label"
+                       data-en="02 — OUR CALLING"
+                       data-zh="02 — 我们的呼召">
+                        02 — OUR CALLING
+                    </p>
+    
+                    <h3 data-en="Our Mission"
+                        data-zh="我们的使命">
+                        Our Mission
+                    </h3>
+    
+                    <div class="info-card-copy">
+                        <p class="mission-statement"
+                           data-en="To become disciples of all nations."
+                           data-zh="去使万民作主的门徒。">
+                            To become disciples of all nations.
+                        </p>
+                    </div>
+    
+                </article>
+    
+                <!-- VALUES -->
+                <article class="info-card">
+    
+                    <div class="info-icon">
+                        <i class="bi bi-heart" aria-hidden="true"></i>
+                    </div>
+    
+                    <p class="info-card-label"
+                       data-en="03 — OUR CHARACTER"
+                       data-zh="03 — 我们的品格">
+                        03 — OUR CHARACTER
+                    </p>
+    
+                    <h3 data-en="Our Values"
+                        data-zh="我们的价值观">
+                        Our Values
+                    </h3>
+    
+                    <div class="info-card-copy">
+                        <p class="values-statement"
+                           data-en="Loyalty, Faith, Love, Unity, and Perseverance."
+                           data-zh="忠心、信心、爱心、同心、恒心。">
+                            Loyalty, Faith, Love, Unity, and Perseverance.
+                        </p>
+                    </div>
+    
+                </article>
+    
+            </div>
+        </div>
+    
+    </section>
+
+   
+    <!-- STORY / OUR HISTORY -->
+    <section class="agpc-resource agpc-history">
+        <div class="container">
+    
+            <div class="history-layout">
+    
+                <div class="history-heading">
+                    <p class="section-eyebrow"
+                       data-en="OUR JOURNEY"
+                       data-zh="我们的历程">
+                        OUR JOURNEY
+                    </p>
+    
+                    <h2 data-en="Our History"
+                        data-zh="我们的历史">
+                        Our History
+                    </h2>
+                </div>
+    
+                <div class="history-content">
+    
+                    <p data-en="Learn more about the history and journey of Abundant Grace Presbyterian Church."
+                       data-zh="了解嘉恩堂长老会的历史与发展历程。">
+                        Learn more about the history and journey of Abundant Grace Presbyterian Church.
+                    </p>
+    
+                    <a id="historyDocumentLink"
+                       href="#"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="agpc-visit-link">
+    
+                        <span data-en="VIEW HISTORY DOCUMENT"
+                              data-zh="查看教会历史文件">
+                            VIEW HISTORY DOCUMENT
+                        </span>
+    
+                        <i class="bi bi-arrow-up-right"
+                           aria-hidden="true"></i>
+    
+                    </a>
+    
+                </div>
+    
+            </div>
+    
+            <div class="history-divider" aria-hidden="true"></div>
+    
+            <p class="history-note"
+               data-en="Remembering our journey. Continuing in faith."
+               data-zh="回顾我们的历程，凭信心继续前行。">
+                Remembering our journey. Continuing in faith.
+            </p>
+    
+        </div>
+    </section>
+
+    
+    
+    <!-- LEADERSHIP -->
+    <section class="py-5 agpc-leadership">
+        <div class="container">
+    
+            <!-- SECTION HEADING -->
+            <div class="text-center leadership-heading">
+    
+                <p class="section-eyebrow"
+                   data-en="OUR LEADERS"
+                   data-zh="我们的领袖">
+                    OUR LEADERS
+                </p>
+    
+                <h2 data-en="Our Leadership"
+                    data-zh="我们的领袖团队">
+                    Our Leadership
+                </h2>
+    
+                <p class="leadership-intro"
+                   data-en="Meet the people who serve and lead our church community."
+                   data-zh="认识在教会中服事并带领我们的同工。">
+                    Meet the people who serve and lead our church community.
+                </p>
+    
+            </div>
+    
+            <!-- =====================================
+                 PASTORAL & PREACHING TEAM
+            ====================================== -->
+    
+            <div class="leadership-team">
+    
+                <div class="leadership-team-heading">
+    
+                    <h3 data-en="Pastoral & Preaching Team"
+                        data-zh="牧者与传道团队">
+                        Pastoral & Preaching Team
+                    </h3>
+    
+                    <div class="leadership-heading-line"></div>
+    
+                </div>
+    
+    
+                <div class="row g-4 justify-content-center">
+    
+    
+                    <!-- REVEREND JESSIE LEE -->
+                    <div class="col-6 col-md-4 col-lg-3">
+    
+                        <div class="leader-card">
+    
+                            <img src="Images/AGPC/Jessie.jpeg"
+                                 class="leader-image"
+                                 alt="Reverend Jessie Lee">
+    
+                            <div class="leader-info">
+    
+                                <h5 data-en="Jessie Lee"
+                                    data-zh="李丽梅">
+                                    Jessie Lee
+                                </h5>
+    
+                                <p data-en="Reverend"
+                                   data-zh="牧师">
+                                    Reverend
+                                </p>
+    
+                            </div>
+    
+                        </div>
+    
+                    </div>
+    
+    
+                    <!-- PREACHER JOSHUA LAI -->
+                    <div class="col-6 col-md-4 col-lg-3">
+    
+                        <div class="leader-card">
+    
+                            <img src="Images/AGPC/Joshua.jpeg"
+                                 class="leader-image"
+                                 alt="Preacher Joshua Lai">
+    
+                            <div class="leader-info">
+    
+                                <h5 data-en="Joshua Lai"
+                                    data-zh="黎明光">
+                                    Joshua Lai
+                                </h5>
+    
+                                <p data-en="Preacher"
+                                   data-zh="传道">
+                                    Preacher
+                                </p>
+    
+                            </div>
+    
+                        </div>
+    
+                    </div>
+    
+    
+                    <!-- PREACHER MALINEE -->
+                    <div class="col-6 col-md-4 col-lg-3">
+    
+                        <div class="leader-card">
+    
+                            <img src="Images/AGPC/Malinee.jpeg"
+                                 class="leader-image"
+                                 alt="Preacher Malinee">
+    
+                            <div class="leader-info">
+    
+                                <h5 data-en="Malinee"
+                                    data-zh="何远婞">
+                                    Malinee
+                                </h5>
+    
+                                <p data-en="Preacher"
+                                   data-zh="传道">
+                                    Preacher
+                                </p>
+    
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
+            <!-- =====================================
+                 ELDER & DEACON BOARD
+            ====================================== -->
+    
+            <div class="leadership-team">
+    
+                <div class="leadership-team-heading">
+    
+                    <h3 data-en="Elders"
+                        data-zh="长老">
+                        Elders
+                    </h3>
+    
+                    <div class="leadership-heading-line"></div>
+    
+                </div>
+    
+    
+                <div class="row g-4 justify-content-center">
+    
+    
+                    <!-- ELDER JOSEPH SEO -->
+                    <div class="col-6 col-md-4 col-lg-3">
+    
+                        <div class="leader-card">
+    
+                            <img src="Images/AGPC/Joseph.jpeg"
+                                 class="leader-image"
+                                 alt="Elder Joseph Seo">
+    
+                            <div class="leader-info">
+    
+                                <h5 data-en="Joseph Seo"
+                                    data-zh="谢山汉">
+                                    Joseph Seo
+                                </h5>
+    
+                                <p data-en="Elder"
+                                   data-zh="长老">
+                                    Elder
+                                </p>
+    
+                            </div>
+    
+                        </div>
+    
+                    </div>
+    
+    
+                    <!-- ELDER JAMES SEAH -->
+                    <div class="col-6 col-md-4 col-lg-3">
+    
+                        <div class="leader-card">
+    
+                            <img src="Images/AGPC/James.jpeg"
+                                 class="leader-image"
+                                 alt="Elder James Seah">
+    
+                            <div class="leader-info">
+    
+                                <h5 data-en="James Seah"
+                                    data-zh="谢冰天">
+                                    James Seah
+                                </h5>
+    
+                                <p data-en="Elder"
+                                   data-zh="长老">
+                                    Elder
+                                </p>
+    
+                            </div>
+    
+                        </div>
+    
+                    </div>
+    
+    
+                    <!-- ELDER HO WEI SIN -->
+                    <div class="col-6 col-md-4 col-lg-3">
+    
+                        <div class="leader-card">
+    
+                            <img src="Images/AGPC/Wei Sin.jpeg"
+                                 class="leader-image"
+                                 alt="Elder Ho Wei Sin">
+    
+                            <div class="leader-info">
+    
+                                <h5 data-en="Ho Wei Sin"
+                                    data-zh="何伟信">
+                                    Ho Wei Sin
+                                </h5>
+    
+                                <p data-en="Elder"
+                                   data-zh="长老">
+                                    Elder
+                                </p>
+    
+                            </div>
+    
+                        </div>
+    
+                     </div> <!-- End of Ho Wei Sin's column -->
+
+                </div> <!-- End of Elders row -->
+
+            </div> <!-- End of Elders section -->
+
+
+            <!-- =====================================
+                 DEACONS & DEACONESS
+            ====================================== -->
+
+            <div class="leadership-team">
+
+                <div class="leadership-team-heading">
+
+                    <h3 data-en="Deacons &amp; Deaconess"
+                        data-zh="执事">
+                        Deacons &amp; Deaconess
+                    </h3>
+
+                    <div class="leadership-heading-line"></div>
+
+                </div>
+
+                <div class="row g-4 justify-content-center">
+                    
+                    <div class="col-6 col-md-4 col-lg-3">
+    
+                        <div class="leader-card">
+    
+                            <img src="Images/AGPC/Benjamin.jpeg"
+                                 class="leader-image"
+                                 alt="Deacon Benjamin Teo">
+    
+                            <div class="leader-info">
+    
+                                <h5 data-en="Benjamin Teo"
+                                    data-zh="张胜豪">
+                                    Benjamin Teo
+                                </h5>
+    
+                                <p data-en="Deacon"
+                                   data-zh="执事">
+                                    Deacon
+                                </p>
+    
+                            </div>
+    
+                        </div>
+    
+                    </div>
+    
+    
+                    <!-- DEACON ESMOND SEAH -->
+                    <div class="col-6 col-md-4 col-lg-3">
+    
+                        <div class="leader-card">
+    
+                            <img src="Images/AGPC/Esmond.jpeg"
+                                 class="leader-image"
+                                 alt="Deacon Esmond Seah">
+    
+                            <div class="leader-info">
+    
+                                <h5 data-en="Esmond Seah"
+                                    data-zh="谢承信">
+                                    Esmond Seah
+                                </h5>
+    
+                                <p data-en="Deacon"
+                                   data-zh="执事">
+                                    Deacon
+                                </p>
+    
+                            </div>
+    
+                        </div>
+    
+                    </div>
+    
+    
+                    <!-- DEACONESS ADELINE GOH -->
+                    <div class="col-6 col-md-4 col-lg-3">
+    
+                        <div class="leader-card">
+    
+                            <img src="Images/AGPC/Adeline.jpeg"
+                                 class="leader-image"
+                                 alt="Deaconess Adeline Goh">
+    
+                            <div class="leader-info">
+    
+                                <h5 data-en="Adeline Goh"
+                                    data-zh="吴盈溢">
+                                    Adeline Goh
+                                </h5>
+    
+                                <p data-en="Deaconess"
+                                   data-zh="女执事">
+                                    Deaconess
+                                </p>
+    
+                            </div>
+    
+                        </div>
+    
+                    </div>
+    
+    
+                    <!-- DEACON JORGE SEO -->
+                    <div class="col-6 col-md-4 col-lg-3">
+    
+                        <div class="leader-card">
+    
+                            <img src="Images/AGPC/Jorge.jpeg"
+                                 class="leader-image"
+                                 alt="Deacon Jorge Seo">
+    
+                            <div class="leader-info">
+    
+                                <h5 data-en="Jorge Seo"
+                                    data-zh="谢汉汉">
+                                    Jorge Seo
+                                </h5>
+    
+                                <p data-en="Deacon"
+                                   data-zh="执事">
+                                    Deacon
+                                </p>
+    
+                            </div>
+    
+                        </div>
+    
+                    </div>
+    
+    
+                </div>
+    
+            </div>
+    
+        </div>
+    </section>
+
+
+    
+    
+    <!-- CTA -->
+    <section class="cta-section text-center py-5">
+        <div class="container">
+    
+            <h2 data-en="Journey With Us"
+                data-zh="与我们同行">
+                Journey With Us
+            </h2>
+    
+            <p data-en="We welcome you to worship, grow, and serve with us."
+               data-zh="我们欢迎您一同敬拜、成长与服事。">
+                We welcome you to worship, grow, and serve with us.
+            </p>
+    
+            <div class="agpc-cta-actions">
+                <a href="Visit Us.html"
+                   class="btn btn-cta"
+                   data-en="Plan a Visit"
+                   data-zh="计划来访">
+                    Plan a Visit
+                </a>
+    
+                <a href="Connect.html"
+                   class="btn btn-cta"
+                   data-en="Contact Us"
+                   data-zh="联系我们">
+                    Contact Us
+                </a>
+            </div>
+    
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p>© Abundant Grace Presbyterian Church</p>
+            <p>Address: 240 Jalan Kayu, Singapore 799464</p>
+            <p>
+                Tel: +65 6556 2492 |
+                Email: abundantgrace@agpc.net.sg
+            </p>
+            <p>
+                Copyright © 2012 - 2025 Abundant Grace Presbyterian Church.
+                All Rights Reserved. UEN: T13SS0122H
+            </p>
+            <p>Member of The Presbyterian Church in Singapore</p>
+        </div>
+    </footer>
+
+</body>
+</html>
