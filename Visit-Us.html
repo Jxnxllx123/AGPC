@@ -1,0 +1,534 @@
+<html>
+    <head>
+        
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+        
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        
+        <link rel="stylesheet" href="CSS/global.css">
+        <link href="CSS/style.css" type="text/css" rel="stylesheet">
+        <link rel="stylesheet" href="CSS/visit.css">
+        
+        <!-- Utils first -->
+        <script src="utils.js"></script>
+
+    </head>
+
+    <body>
+        <!--
+            Everything visible on the webpage goes inside here.
+            This includes text, images, buttons, and anything else people can see and click.
+            Think of this as the "body" of the page — what the visitor actually sees on screen.
+        -->
+
+        <!-- 
+            LANGUAGE TOGGLE GUIDE:
+            - The button at the end of the navbar switches between English and Chinese.
+            - Each text item has a data-en="English text" and data-zh="Chinese text".
+            - To change a label, just update those attributes. Example:
+                <a data-en="Home" data-zh="首页">Home</a>
+        -->
+
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg myNav">
+            <div class="container-fluid d-flex justify-content-between align-items-center">
+                <!-- Logo on the LEFT -->
+                <a class="navbar-brand d-flex align-items-center customlink" href="index.html">
+                    <img src="Images/agpc-logo-new-a3-crop_orig.jpg" alt="Church Logo" class="navbar-logo">
+                    <span class="navbar-text"data-en="Abundant Grace Presbyterian Church"
+                      data-zh="嘉恩堂长老会">
+                    Abundant Grace Presbyterian Church</span>
+                </a>
+
+                <!-- This wrapper contains all nav links and toggle button on the RIGHT -->
+                <div class="d-flex align-items-center">
+                <!-- Navbar toggler (for small screens) -->
+                <button class="navbar-toggler me-3" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Collapsible nav links -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                    <!-- Your nav items here -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="Visit-Us.html" data-en="Visit Us" data-zh="来访我们">Visit Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Sermons.html" data-en="Sermons" data-zh="讲道">Sermons</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Events.html" data-en="Events" data-zh="活动">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Give.html" data-en="Give" data-zh="奉献">Give</a>
+                    </li>
+
+                    <!-- Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false" data-en="About Us" data-zh="关于我们">About Us</a>
+                        <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="AGPC.html" data-en="AGPC" data-zh="嘉恩堂">AGPC</a></li>
+                        <li><a class="dropdown-item" href="Ministries.html" data-en="Ministries" data-zh="事工">Ministries</a></li>
+                        <li><a class="dropdown-item" href="Connect.html" data-en="Connect" data-zh="联系我们">Connect</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Language toggle -->
+                    <li class="nav-item">
+                        <button
+                            class="lang-toggle"
+                            id="languageToggle"
+                            type="button"
+                            aria-label="Switch language"
+                            aria-pressed="false"
+                        >
+                            <span class="lang-toggle-option" data-lang="en">EN</span>
+                            <span class="lang-toggle-option" data-lang="zh">中文</span>
+                            <span class="lang-toggle-slider" aria-hidden="true"></span>
+                        </button>
+                    </li>
+                    </ul>
+                </div>
+                </div>
+            </div>
+        </nav>
+        
+        <!-- HERO: VISIT US -->
+        <section class="visit-hero">
+            <div class="container">
+                <div class="row align-items-center g-4 g-lg-5">
+        
+                    <!-- Welcome message -->
+                    <div class="col-lg-7">
+                        <span class="visit-eyebrow"
+                              data-en="YOU ARE WELCOME HERE"
+                              data-zh="诚挚欢迎您的到来">
+                            YOU ARE WELCOME HERE
+                        </span>
+        
+                        <h1 data-en="Come as you are. Grow with us."
+                            data-zh="欢迎来到嘉恩堂，一同成长。">
+                            Come as you are. Grow with us.
+                        </h1>
+        
+                        <p class="visit-hero-text"
+                           data-en="Join us for worship, discover God's grace, and find a community to grow alongside."
+                           data-zh="欢迎与我们一同敬拜、认识上帝的恩典，并在教会群体中一同成长。">
+                            Join us for worship, discover God's grace,
+                            and find a community to grow alongside.
+                        </p>
+        
+                        <div class="visit-hero-actions">
+                            <a href="#service-info"
+                               class="visit-btn-primary"
+                               data-en="Service Times"
+                               data-zh="聚会时间">
+                                Service Times
+                            </a>
+        
+                            <a href="#our-location"
+                               class="visit-btn-secondary"
+                               data-en="Find Us"
+                               data-zh="寻找我们">
+                                Find Us
+                            </a>
+                        </div>
+                    </div>
+        
+                    <!-- Decorative visual -->
+                    <div class="col-lg-5">
+                        <div class="visit-hero-art">
+                            <div class="visit-art-circle"></div>
+        
+                            <div class="visit-art-card">
+                                <span class="visit-art-symbol" aria-hidden="true">
+                                    <i class="bi bi-heart"></i>
+                                </span>
+        
+                                <p data-en="A place to worship."
+                                   data-zh="敬拜上帝的地方。">
+                                    A place to worship.
+                                </p>
+        
+                                <p data-en="A community to belong."
+                                   data-zh="彼此相属的群体。">
+                                    A community to belong.
+                                </p>
+        
+                                <span class="visit-art-reference"
+                                      data-en="ABUNDANT GRACE PRESBYTERIAN CHURCH"
+                                      data-zh="嘉恩堂长老会">
+                                    ABUNDANT GRACE PRESBYTERIAN CHURCH
+                                </span>
+                            </div>
+        
+                            <span class="visit-art-dot dot-one"></span>
+                            <span class="visit-art-dot dot-two"></span>
+                        </div>
+                    </div>
+        
+                </div>
+            </div>
+        </section>        
+                
+        <!-- SUNDAY WORSHIP -->
+        <section id="service-info" class="visit-info-section">
+            <div class="container">
+        
+                <div class="visit-section-heading">
+                    <span class="visit-eyebrow"
+                          data-en="JOIN OUR CHURCH FAMILY"
+                          data-zh="加入我们的教会大家庭">
+                        JOIN OUR CHURCH FAMILY
+                    </span>
+        
+                    <h2 data-en="Sunday Worship"
+                        data-zh="主日崇拜">
+                        Sunday Worship
+                    </h2>
+        
+                    <p data-en="We'd love to welcome you to worship with us."
+                       data-zh="我们诚挚欢迎您与我们一同敬拜。">
+                        We'd love to welcome you to worship with us.
+                    </p>
+                </div>
+        
+                <!-- Two main service cards -->
+                <div class="row g-4 visit-service-grid">
+        
+                    <!-- 9 AM -->
+                    <div class="col-lg-6">
+                        <article class="visit-service-card visit-service-mandarin">
+        
+                            <div class="visit-service-header">
+                                <div class="visit-service-icon" aria-hidden="true">
+                                    ♧
+                                </div>
+        
+                                <h3>9:00 AM</h3>
+                            </div>
+        
+                            <div class="visit-service-body">
+        
+                                <div class="visit-service-detail">
+                                    <h4 data-en="Mandarin Service"
+                                        data-zh="华语崇拜">
+                                        Mandarin Service
+                                    </h4>
+        
+                                    <p data-en="Level 2 Main Hall"
+                                       data-zh="二楼主礼堂">
+                                        <span aria-hidden="true">⌖</span>
+                                        Level 2 Main Hall
+                                    </p>
+                                </div>
+        
+                                <div class="visit-service-detail">
+                                    <h4 data-en="English Sunday School"
+                                        data-zh="英语主日学">
+                                        English Sunday School
+                                    </h4>
+        
+                                    <p data-en="Classrooms"
+                                       data-zh="课室">
+                                        <span aria-hidden="true">▤</span>
+                                        Classrooms
+                                    </p>
+                                </div>
+        
+                            </div>
+                        </article>
+                    </div>
+        
+                    <!-- 11 AM -->
+                    <div class="col-lg-6">
+                        <article class="visit-service-card visit-service-english">
+        
+                            <div class="visit-service-header">
+                                <div class="visit-service-icon" aria-hidden="true">
+                                    ◷
+                                </div>
+        
+                                <h3>11:00 AM</h3>
+                            </div>
+        
+                            <div class="visit-service-body">
+        
+                                <div class="visit-service-detail">
+                                    <h4 data-en="English Service"
+                                        data-zh="英语崇拜">
+                                        English Service
+                                    </h4>
+        
+                                    <p data-en="Level 2 Main Hall"
+                                       data-zh="二楼主礼堂">
+                                        <span aria-hidden="true">⌖</span>
+                                        Level 2 Main Hall
+                                    </p>
+                                </div>
+        
+                                <div class="visit-service-detail">
+                                    <h4 data-en="Mandarin Sunday School"
+                                        data-zh="华语主日学">
+                                        Mandarin Sunday School
+                                    </h4>
+        
+                                    <p data-en="Classrooms"
+                                       data-zh="课室">
+                                        <span aria-hidden="true">▤</span>
+                                        Classrooms
+                                    </p>
+                                </div>
+        
+                            </div>
+                        </article>
+                    </div>
+        
+                </div>
+        
+                <!-- Cry room: information for parents -->
+                <div class="visit-family-note">
+                    <div class="visit-small-icon" aria-hidden="true">♡</div>
+        
+                    <div>
+                        <h3 data-en="Coming with little ones?"
+                            data-zh="带着年幼的孩子一起来吗？">
+                            Coming with little ones?
+                        </h3>
+        
+                        <p data-en="Parents with young children are welcome to use the cry room on Level 3 during the service."
+                           data-zh="在崇拜期间，带着年幼孩子的家长可使用三楼的育婴室。">
+                            Parents with young children are welcome to use
+                            the cry room on Level 3 during the service.
+                        </p>
+                    </div>
+                </div>
+        
+                <!-- Children's Sunday School -->
+                <article class="visit-children-card">
+        
+                    <div class="visit-small-icon" aria-hidden="true">♡</div>
+        
+                    <div>
+                        <h3 data-en="Children's Sunday School"
+                            data-zh="儿童主日学">
+                            Children's Sunday School
+                        </h3>
+        
+                        <p class="visit-children-time">
+                            <strong>10:30 AM – 11:30 AM</strong>
+                            <span data-en="Classrooms"
+                                  data-zh="课室">
+                                Classrooms
+                            </span>
+                        </p>
+        
+                        <p data-en="Children's Sunday School takes place in the classrooms."
+                           data-zh="儿童主日学在课室进行。">
+                            Children's Sunday School takes place in the classrooms.
+                        </p>
+                    </div>
+        
+                </article>
+        
+            </div>
+        </section>
+
+        
+        <!-- GETTING HERE -->
+        <section id="our-location" class="visit-location-section">
+            <div class="container">
+        
+                <div class="visit-section-heading">
+                    <span class="visit-eyebrow"
+                          data-en="PLAN YOUR JOURNEY"
+                          data-zh="规划您的行程">
+                        PLAN YOUR JOURNEY
+                    </span>
+        
+                    <h2 data-en="Getting Here"
+                        data-zh="如何前来">
+                        Getting Here
+                    </h2>
+        
+                    <p data-en="We look forward to welcoming you to AGPC."
+                       data-zh="我们期待在嘉恩堂欢迎您的到来。">
+                        We look forward to welcoming you to AGPC.
+                    </p>
+                </div>
+        
+                <div class="row g-4 align-items-stretch">
+        
+                    <!-- Address and travel information -->
+                    <div class="col-lg-5">
+        
+                        <div class="visit-location-details">
+        
+                            <!-- Address -->
+                            <div class="visit-location-item">
+                                <div class="visit-location-icon">
+                                    <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                                </div>
+                                <div>
+                                    <h3 data-en="Our Address"
+                                        data-zh="我们的地址">
+                                        Our Address
+                                    </h3>
+        
+                                    <p>
+                                        240 Jalan Kayu,<br>
+                                        Singapore 799464
+                                    </p>
+                                </div>
+                            </div>
+        
+                            <!-- Parking -->
+                            <div class="visit-location-item">
+                                <div class="visit-location-icon">
+                                    <i class="bi bi-p-square" aria-hidden="true"></i>
+                                </div>
+                                <div>
+                                    <h3 data-en="Parking"
+                                        data-zh="停车">
+                                        Parking
+                                    </h3>
+        
+                                    <p data-en="Limited parking is available within the church grounds. Please arrive early if possible."
+                                       data-zh="教会范围内设有有限的停车位，建议您尽早抵达。">
+                                        Limited parking is available within
+                                        the church grounds. Please arrive
+                                        early if possible.
+                                    </p>
+                                </div>
+                            </div>
+        
+                            <!-- Alternative car park -->
+                            <div class="visit-location-item">
+                                <div class="visit-location-icon">
+                                    <i class="bi bi-car-front" aria-hidden="true"></i>
+                                </div>
+                                <div>
+                                    <h3 data-en="Getting Here by Car"
+                                        data-zh="驾车前来">
+                                        Getting Here by Car
+                                    </h3>
+        
+                                    <p data-en="If parking within the church grounds is full, you may use the nearby Jalan Kayu Public Car Park."
+                                       data-zh="如果教会范围内的停车位已满，您可以使用附近的 Jalan Kayu 公共停车场。">
+                                        If parking within the church grounds
+                                        is full, you may use the nearby
+                                        Jalan Kayu Public Car Park.
+                                    </p>
+                                </div>
+                            </div>
+        
+                            <!-- Public transport -->
+                            <div class="visit-location-item">
+                                <div class="visit-location-icon">
+                                    <i class="bi bi-bus-front" aria-hidden="true"></i>
+                                </div>
+
+                                <div>
+                                    <h3 data-en="Public Transport"
+                                        data-zh="公共交通">
+                                        Public Transport
+                                    </h3>
+        
+                                    <p data-en="Nearest LRT: Thanggam (SW4), approximately a 3-minute walk. Bus services: 85, 86, 102 and 103. Bus stops: 68039 and 68031."
+                                       data-zh="最近的轻轨站：Thanggam（SW4），步行约3分钟。巴士服务：85、86、102及103。巴士站编号：68039及68031。">
+                                        Nearest LRT: Thanggam (SW4),
+                                        approximately a 3-minute walk.
+                                        Bus services: 85, 86, 102 and 103.
+                                        Bus stops: 68039 and 68031.
+                                    </p>
+                                </div>
+                            </div>
+        
+                        </div>
+                    </div>
+        
+                    <!-- Map -->
+                    <div class="col-lg-7">
+                        <div class="visit-map-card">
+        
+                            <iframe
+                                src="https://www.google.com/maps?q=240+Jalan+Kayu+Singapore+799464&z=17&output=embed"
+                                title="Map showing Abundant Grace Presbyterian Church"
+                                loading="lazy"
+                                allowfullscreen>
+                            </iframe>
+        
+                            <div class="visit-map-footer">
+                                <div>
+                                    <strong>AGPC</strong>
+                                    <p>240 Jalan Kayu, Singapore 799464</p>
+                                </div>
+        
+                                <a
+                                    href="https://www.google.com/maps/dir/?api=1&amp;destination=240+Jalan+Kayu+Singapore+799464"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="visit-map-link"
+                                    data-en="View on Google Maps ↗"
+                                    data-zh="在 Google 地图查看 ↗">
+                                    View on Google Maps ↗
+                                </a>
+                            </div>
+        
+                        </div>
+                    </div>
+        
+                </div>
+            </div>
+        </section>
+
+
+        <!-- PLAN A VISIT CTA -->
+        <section class="cta-section text-center">
+        <div class="container">
+            <h2 data-en="Plan Your Visit" data-zh="计划参与我们的聚会">Plan Your Visit</h2>
+            <p data-en="We would love to welcome you to our community." data-zh="我们很高兴欢迎您加入我们的群体。">
+            We would love to welcome you to our community.
+            </p>
+            <a href="Connect.html"
+               class="btn btn-cta"
+               data-en="Contact Us"
+               data-zh="联系我们">
+                Contact Us
+            </a>
+        </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="container text-center">
+                <p>© Abundant Grace Presbyterian Church</p>
+                <p>
+                    Address: 240 Jalan Kayu, Singapore 799464
+                </p>
+                <p>
+                    Tel: +65 6556 2492 |
+                    Email: <a href="mailto:abundantgrace@agpc.net.sg">abundantgrace@agpc.net.sg</a>
+                </p>
+                <p>
+                    Copyright © 2012 - 2025 Abundant Grace Presbyterian Church.
+                    All Rights Reserved. UEN: T13SS0122H
+                </p>
+                <p>Member of The Presbyterian Church in Singapore</p>
+            </div>
+        </footer>
+
+    </body>
+</html>
