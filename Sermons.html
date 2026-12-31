@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sermons</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap first -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Shared styles -->
+    <link rel="stylesheet" href="CSS/global.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    
+    <!-- Page-specific styles: keep this last -->
+    <link rel="stylesheet" href="CSS/sermons.css">
+
+    <!-- Utils first -->
+    <script src="utils.js"></script>
+
+    <!--  DATA FIRST -->
+    <script src="sermons-data.js"></script>
+
+    <!--  THEN UI -->
+    <script src="sermons-ui.js"></script>
+
+    </head>
+    <body>
+
+        <!-- Navbar here -->
+        <nav class="navbar navbar-expand-lg myNav">
+            <div class="container-fluid d-flex justify-content-between align-items-center">
+                <!-- Logo on the LEFT -->
+                <a class="navbar-brand d-flex align-items-center customlink" href="index.html">
+                    <img src="Images/agpc-logo-new-a3-crop_orig.jpg" alt="Church Logo" class="navbar-logo">
+                    <span class="navbar-text"data-en="Abundant Grace Presbyterian Church"
+                          data-zh="嘉恩堂长老会">
+                        Abundant Grace Presbyterian Church</span>
+                </a>
+    
+                <!-- This wrapper contains all nav links and toggle button on the RIGHT -->
+                <div class="d-flex align-items-center">
+                <!-- Navbar toggler (for small screens) -->
+                <button class="navbar-toggler me-3" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+    
+                <!-- Collapsible nav links -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                    <!-- Your nav items here -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="Visit-Us.html" data-en="Visit Us" data-zh="来访我们">Visit Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Sermons.html" data-en="Sermons" data-zh="讲道">Sermons</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Events.html" data-en="Events" data-zh="活动">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Give.html" data-en="Give" data-zh="奉献">Give</a>
+                    </li>
+    
+                    <!-- Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false" data-en="About Us" data-zh="关于我们">About Us</a>
+                        <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="AGPC.html" data-en="AGPC" data-zh="嘉恩堂">AGPC</a></li>
+                        <li><a class="dropdown-item" href="Ministries.html" data-en="Ministries" data-zh="事工">Ministries</a></li>
+                        <li><a class="dropdown-item" href="Connect.html" data-en="Connect" data-zh="联系我们">Connect</a></li>
+                        </ul>
+                    </li>
+    
+                    <!-- Language toggle -->
+                    <li class="nav-item">
+                        <button
+                            class="lang-toggle"
+                            id="languageToggle"
+                            type="button"
+                            aria-label="Switch language"
+                            aria-pressed="false"
+                        >
+                            <span class="lang-toggle-option" data-lang="en">EN</span>
+                            <span class="lang-toggle-option" data-lang="zh">中文</span>
+                            <span class="lang-toggle-slider" aria-hidden="true"></span>
+                        </button>
+                    </li>
+                    </ul>
+                </div>
+                </div>
+            </div>
+        </nav> 
+    
+        
+        <!-- Page title -->
+        <section class="hero-section hero-sermons">
+            <div class="container text-center">
+                <div class="sermons-hero-content">
+        
+                    <h1 data-en="Sermons"
+                        data-zh="讲道">
+                        Sermons
+                    </h1>
+        
+                    <p data-en="Welcome! Watch or listen to our latest sermons from English, Chinese, and Combined services."
+                        data-zh="欢迎观看我们的最新讲道，包括英语、华语及联合崇拜。">
+                        Welcome! Watch or listen to our latest sermons from English, Chinese, and Combined services.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+         
+        
+        <!-- SERMON ARCHIVE -->
+        <section class="sermons-archive">
+            <div class="container">
+        
+                <!-- Archive introduction -->
+                <div class="sermons-intro">
+                    <span class="sermons-eyebrow"
+                          data-en="GROW IN THE WORD"
+                          data-zh="在神的话语中成长">
+                        GROW IN THE WORD
+                    </span>
+        
+                    <h2 data-en="Messages for the Journey"
+                        data-zh="与你同行的信息">
+                        Messages for the Journey
+                    </h2>
+        
+                    <p data-en="Revisit God's Word through our Sunday sermons, from English and Chinese services to our combined worship gatherings."
+                       data-zh="透过主日讲道再次领受神的话语，包括英语、华语及联合崇拜。">
+                        Revisit God's Word through our Sunday sermons, from
+                        English and Chinese services to our combined worship gatherings.
+                    </p>
+                </div>
+
+                <!-- FEATURED SERMONS -->
+                <section class="featured-sermons-section">
+                    <div class="container">
+                        <div class="featured-sermons-intro">
+                            <p data-en="LATEST MESSAGES"
+                               data-zh="最新讲道">
+                                LATEST MESSAGES
+                            </p>
+                
+                            <h2 data-en="Featured Sermons"
+                                data-zh="精选讲道">
+                                Featured Sermons
+                            </h2>
+                        </div>
+                
+                        <div id="featured-sermons" class="row g-4">
+                            <!-- Populated by sermons-ui.js -->
+                        </div>
+                    </div>
+                </section>
+                <!-- END FEATURED SERMONS -->
+        
+                <!-- Search -->
+                
+                <!-- SERMON ARCHIVE HEADING -->
+                <div class="sermon-library-heading">
+                    <span class="sermons-eyebrow"
+                          data-en="EXPLORE OUR MESSAGES"
+                          data-zh="探索我们的讲道">
+                        EXPLORE OUR MESSAGES
+                    </span>
+                
+                    <h2 data-en="Sermon Archive"
+                        data-zh="讲道存档">
+                        Sermon Archive
+                    </h2>
+                
+                    <p data-en="Search and revisit messages from our Sunday services."
+                       data-zh="搜索并重温我们主日崇拜的信息。">
+                        Search and revisit messages from our Sunday services.
+                    </p>
+                </div>
+                
+                <div class="sermons-toolbar">
+                    <label class="visually-hidden"
+                           for="sermonSearch"
+                           data-en="Search sermons"
+                           data-zh="搜索讲道">
+                        Search sermons
+                    </label>
+        
+                    <div class="sermon-search-wrap">
+                        <span aria-hidden="true" class="sermon-search-icon">
+                            &#9906;
+                        </span>
+        
+                        <input
+                            type="search"
+                            id="sermonSearch"
+                            class="form-control sermon-search"
+                            placeholder="Search by sermon title or preacher..."
+                            data-en-placeholder="Search by sermon title or preacher..."
+                            data-zh-placeholder="搜索讲道标题或讲员..."
+                        >
+                    </div>
+                </div>
+        
+                
+                <!-- Service filters -->
+                <div class="sermon-filter-wrap">
+                    <div class="sermon-filters"
+                         id="sermonTabs"
+                         role="group"
+                         aria-label="Filter sermons by service"
+                         data-en-aria-label="Filter sermons by service"
+                         data-zh-aria-label="按崇拜类别筛选讲道">
+                
+                        <button class="sermon-filter active"
+                                type="button"
+                                data-filter="all"
+                                aria-pressed="true"
+                                data-en="All Sermons"
+                                data-zh="所有讲道">
+                            All Sermons
+                        </button>
+                
+                        <button class="sermon-filter"
+                                type="button"
+                                data-filter="en"
+                                aria-pressed="false"
+                                data-en="English"
+                                data-zh="英语">
+                            English
+                        </button>
+                
+                        <button class="sermon-filter"
+                                type="button"
+                                data-filter="zh"
+                                aria-pressed="false"
+                                data-en="Chinese"
+                                data-zh="华语">
+                            Chinese
+                        </button>
+                
+                        <button class="sermon-filter"
+                                type="button"
+                                data-filter="both"
+                                aria-pressed="false"
+                                data-en="Combined"
+                                data-zh="联合崇拜">
+                            Combined
+                        </button>
+                
+                    </div>
+                </div>
+
+
+                <!-- Sermon listings -->
+                <div class="tab-content sermon-tab-content"
+                     id="sermonTabContent">
+        
+                    <!-- All sermons -->
+                    <div class="tab-pane fade show active"
+                         id="all-sermons"
+                         role="tabpanel"
+                         aria-labelledby="all-tab"
+                         tabindex="0">
+        
+                        <div id="all-sermons-grid" class="row sermon-grid"></div>
+                        <div id="all-pagination"
+                             class="sermon-pagination"></div>
+                    </div>
+        
+                    <!-- English -->
+                    <div class="tab-pane fade"
+                         id="english"
+                         role="tabpanel"
+                         aria-labelledby="english-tab"
+                         tabindex="0">
+        
+                        <div id="english-grid" class="sermon-grid"></div>
+                        <div id="en-pagination"
+                             class="sermon-pagination"></div>
+                    </div>
+        
+                    <!-- Chinese -->
+                    <div class="tab-pane fade"
+                         id="chinese"
+                         role="tabpanel"
+                         aria-labelledby="chinese-tab"
+                         tabindex="0">
+        
+                        <div id="chinese-grid" class="sermon-grid"></div>
+                        <div id="zh-pagination"
+                             class="sermon-pagination"></div>
+                    </div>
+        
+                    <!-- Combined -->
+                    <div class="tab-pane fade"
+                         id="combined"
+                         role="tabpanel"
+                         aria-labelledby="combined-tab"
+                         tabindex="0">
+        
+                        <div id="combined-grid" class="sermon-grid"></div>
+                        <div id="both-pagination"
+                             class="sermon-pagination"></div>
+                    </div>
+        
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- END SERMON ARCHIVE -->
+        <!-- SERMON VIDEO MODAL -->
+        <div class="modal fade" id="videoModal" tabindex="-1"
+             aria-labelledby="videoModalTitle" aria-hidden="true">
+        
+            <div class="modal-dialog modal-dialog-centered modal-xl">
+                <div class="modal-content sermon-modal-content">
+        
+                    <div class="modal-header">
+                        <div>
+                            <h5 class="modal-title" id="videoModalTitle">
+                                Watch Sermon
+                            </h5>
+                            <p class="sermon-modal-pastor mb-0"
+                               id="videoModalPastor"></p>
+                        </div>
+        
+                        <button type="button"
+                                class="btn-close"
+                                data-bs-dismiss="modal"
+                                aria-label="Close"></button>
+                    </div>
+        
+                    <div class="modal-body p-0">
+                        <div class="sermon-modal-video-wrapper">
+                            <iframe
+                                id="modalVideo"
+                                src=""
+                                title="Sermon video"
+                                allow="accelerometer; autoplay; clipboard-write;
+                                       encrypted-media; gyroscope; picture-in-picture;
+                                       web-share"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+        
+                </div>
+            </div>
+        </div>
+
+
+        <!-- FOOTER -->
+        <footer class="footer mt-5">
+            <div class="container text-center">
+                <p>© Abundant Grace Presbyterian Church</p>
+                <p>
+                    Address: 240 Jalan Kayu, Singapore 799464
+                </p>
+                <p>
+                    Tel: +65 6556 2492 |
+                    Email: <a href="mailto:abundantgrace@agpc.net.sg">abundantgrace@agpc.net.sg</a>
+                </p>
+                <p>
+                    Copyright © 2012 - 2025 Abundant Grace Presbyterian Church.
+                    All Rights Reserved. UEN: T13SS0122H
+                </p>
+                <p>Member of The Presbyterian Church in Singapore</p>
+            </div>
+        </footer>
+
+    </body>
+</html>
