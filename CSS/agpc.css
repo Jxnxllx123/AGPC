@@ -1,0 +1,1380 @@
+
+/* =====================================================
+   AGPC PAGE — VISUAL DESIGN
+   File: CSS/agpc.css
+===================================================== */
+
+
+/* =====================================================
+   AGPC — TYPOGRAPHY SYSTEM
+===================================================== */
+
+.agpc-page {
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    color: var(--brand-dark, #2F4156);
+    background: #FFFFFF;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Elegant editorial headings */
+.agpc-page h1,
+.agpc-page h2,
+.agpc-page h3 {
+    font-family: var(--font-heading, "DM Serif Display"), serif;
+    font-weight: 400;
+    letter-spacing: -0.025em;
+}
+
+/* Main section headings */
+.agpc-page section h2 {
+    margin-bottom: 1.25rem;
+    color: var(--brand-dark, #2F4156);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+/* Card and subsection headings */
+.agpc-page section h5 {
+    margin-bottom: 0.75rem;
+    color: var(--brand-dark, #2F4156);
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+/* Consistent readable body text */
+.agpc-page p,
+.agpc-page li {
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+/* Small editorial labels */
+.agpc-page .section-eyebrow {
+    margin-bottom: 0.75rem;
+    color: #B96F53;;
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+/* Mobile typography */
+@media (max-width: 767.98px) {
+    .agpc-page section h2 {
+        font-size: clamp(2rem, 8vw, 2.6rem);
+        line-height: 1.2;
+    }
+
+    .agpc-page p,
+    .agpc-page li {
+        font-size: 0.98rem;
+        line-height: 1.8;
+    }
+}
+
+
+
+/* =====================================================
+   01. AGPC — EDITORIAL HERO
+===================================================== */
+
+.agpc-page .agpc-hero {
+    --hero-ink: var(--brand-beige, #F5EFEB);
+    --hero-muted: var(--brand-light, #C8D9E6);
+    --hero-clay: var(--accent-clay, #C58D72);
+
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 62vh;
+    padding: clamp(6rem, 10vw, 9rem) 1.5rem !important;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            120deg,
+            rgba(35, 49, 67, 0.88) 0%,
+            rgba(47, 65, 86, 0.72) 55%,
+            rgba(47, 65, 86, 0.55) 100%
+        ),
+        url("../Images/Church.jpg") center / cover no-repeat !important;
+
+    color: var(--hero-ink);
+    text-align: center;
+}
+
+/* Keep the content centred and readable */
+.agpc-page .agpc-hero .agpc-hero-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1000px;
+    margin-inline: auto;
+}
+
+.agpc-page .agpc-hero .container {
+    max-width: 850px;
+}
+
+/* Small editorial introduction */
+.agpc-page .agpc-hero .agpc-hero-eyebrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+
+    margin-bottom: 1.75rem;
+
+    color: var(--hero-muted);
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    line-height: 1.6;
+}
+
+/* Decorative lines */
+.agpc-page .agpc-hero .agpc-hero-eyebrow-line {
+    display: block;
+    width: 30px;
+    height: 1px;
+    flex-shrink: 0;
+    background: var(--hero-clay);
+}
+
+/* Main title */
+.agpc-page .agpc-hero h1 {
+    margin: 0;
+
+    color: #FFFFFF;
+    font-family: var(--font-heading, "DM Serif Display"), serif;
+    font-size: clamp(3.2rem, 7vw, 5.5rem);
+    font-weight: 400;
+    letter-spacing: -0.035em;
+    line-height: 1.08;
+    text-wrap: balance;
+}
+
+/* Subtitle */
+.agpc-page .agpc-hero p {
+    max-width: 660px;
+    margin: 1.5rem auto 0;
+
+    color: rgba(245, 239, 235, 0.9);
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: clamp(1.05rem, 1.7vw, 1.25rem);
+    font-weight: 400;
+    line-height: 1.8;
+    text-wrap: pretty;
+}
+
+/* Gentle transition into the next section */
+.agpc-page .agpc-intro {
+    position: relative;
+    padding-top: clamp(4rem, 7vw, 6rem) !important;
+    padding-bottom: clamp(4rem, 7vw, 6rem) !important;
+    background: #FFFFFF;
+}
+
+/* Mobile hero */
+@media (max-width: 767.98px) {
+    .agpc-page .agpc-hero {
+        min-height: 52vh;
+        padding: 5.5rem 1.25rem !important;
+    }
+
+    .agpc-page .agpc-hero .agpc-hero-eyebrow {
+        gap: 9px;
+        margin-bottom: 1.5rem;
+        font-size: 0.72rem;
+        letter-spacing: 0.14em;
+    }
+
+    .agpc-page .agpc-hero .agpc-hero-eyebrow-line {
+        width: 20px;
+    }
+
+    .agpc-page .agpc-hero h1 {
+        font-size: clamp(2.8rem, 10vw, 4rem);
+        line-height: 1.1;
+    }
+
+    .agpc-page .agpc-hero p {
+        margin-top: 1.25rem;
+        font-size: 1rem;
+        line-height: 1.75;
+    }
+}
+
+
+
+/* =====================================================
+   AGPC — EDITORIAL VISIT US LINKS
+===================================================== */
+
+.agpc-page .agpc-visit-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 0 0 7px;
+    border: 0;
+    border-bottom: 1px solid var(--accent-clay);
+    border-radius: 0;
+    background: transparent;
+
+    color: var(--brand-dark);
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1.6;
+    text-decoration: none;
+
+    transition:
+        gap 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.agpc-page .agpc-visit-link i {
+    color: var(--accent-hover);
+    font-size: 1.1rem;
+    transition: transform 0.25s ease;
+}
+
+.agpc-page .agpc-visit-link:hover {
+    gap: 18px;
+    color: var(--accent-hover);
+    border-bottom-color: var(--accent-hover);
+}
+
+.agpc-page .agpc-visit-link:hover i {
+    transform: translate(2px, -2px);
+}
+
+.agpc-page .agpc-visit-link:focus-visible {
+    outline: 2px solid var(--brand-primary);
+    outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .agpc-page .agpc-visit-link,
+    .agpc-page .agpc-visit-link i {
+        transition: none;
+    }
+}
+
+
+
+/* 02. SECTION HEADINGS */
+
+.agpc-page section h2 {
+    margin-bottom: 1.25rem;
+    color: var(--brand-dark);
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.agpc-page .section-eyebrow {
+    margin-bottom: 0.75rem;
+    color: var(--brand-primary);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+
+
+/* =====================================================
+   03. AGPC — WHO WE ARE
+   Editorial introduction
+===================================================== */
+
+.agpc-page .agpc-intro {
+    position: relative;
+    padding: clamp(4.5rem, 8vw, 7rem) 0 !important;
+    background: #FFFFFF;
+}
+
+/* Balanced text and image layout */
+.agpc-page .agpc-intro .row {
+    align-items: center;
+    --bs-gutter-x: clamp(2rem, 5vw, 5rem);
+    --bs-gutter-y: 2.5rem;
+}
+
+/* Introduction heading */
+.agpc-page .agpc-intro h2 {
+    max-width: 520px;
+    margin-bottom: 1.75rem;
+
+    color: var(--brand-dark, #2F4156);
+    font-family: var(--font-heading, "DM Serif Display"), serif;
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    font-weight: 400;
+    letter-spacing: -0.025em;
+    line-height: 1.15;
+}
+
+/* Subtle decorative underline */
+.agpc-page .agpc-intro h2::after {
+    content: "";
+    display: block;
+
+    width: 54px;
+    height: 2px;
+    margin-top: 1.25rem;
+
+    background: var(--accent-clay, #C58D72);
+}
+
+/* Readable introduction paragraphs */
+.agpc-page .agpc-intro p {
+    max-width: 520px;
+    margin-bottom: 1.25rem;
+
+    color: #526575;
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.95;
+}
+
+/* Church membership note */
+.agpc-page .agpc-intro p.text-muted {
+    display: inline-block;
+    margin-top: 0.5rem;
+    margin-bottom: 0;
+
+    padding: 0.7rem 1rem;
+    border-left: 2px solid var(--accent-clay, #C58D72);
+
+    background: #F5F3F0;
+    color: #526575 !important;
+
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+/* Church photograph */
+.agpc-page .agpc-intro .intro-image {
+    display: block;
+    width: 100%;
+    height: clamp(320px, 38vw, 480px);
+    max-height: none;
+
+    border: 1px solid rgba(47, 65, 86, 0.08);
+    border-radius: 6px 72px 6px 6px;
+
+    object-fit: cover;
+    object-position: center;
+
+    box-shadow: 0 18px 45px rgba(47, 65, 86, 0.10);
+}
+
+/* Smooth visual transition into Foundation */
+.agpc-page .agpc-foundation {
+    position: relative;
+    padding: clamp(4.5rem, 8vw, 6.5rem) 0 !important;
+
+    background: var(--brand-dark, #2F4156) !important;
+}
+
+/* Mobile adjustments */
+@media (max-width: 767.98px) {
+    .agpc-page .agpc-intro {
+        padding: 4rem 0 !important;
+    }
+
+    .agpc-page .agpc-intro .row {
+        --bs-gutter-y: 2rem;
+    }
+
+    .agpc-page .agpc-intro h2 {
+        margin-bottom: 1.25rem;
+        font-size: clamp(2.3rem, 9vw, 3rem);
+    }
+
+    .agpc-page .agpc-intro p {
+        font-size: 0.98rem;
+        line-height: 1.85;
+    }
+
+    .agpc-page .agpc-intro .intro-image {
+        height: 300px;
+        border-radius: 6px 48px 6px 6px;
+    }
+}
+
+
+/* =====================================================
+   04. OUR FOUNDATION
+===================================================== */
+
+.agpc-page .agpc-foundation {
+    position: relative;
+    padding: clamp(4.5rem, 8vw, 7rem) 1.5rem;
+    overflow: hidden;
+    background: var(--brand-dark);
+    color: var(--brand-white);
+}
+
+/* Section introduction */
+
+.agpc-page .agpc-foundation .section-eyebrow {
+    margin-bottom: 1rem;
+    color: var(--brand-light);
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    line-height: 1.6;
+    text-transform: uppercase;
+}
+
+.agpc-page .agpc-foundation h2 {
+    margin-bottom: 1rem;
+    color: var(--brand-white);
+    font-family: var(--font-heading, "DM Serif Display"), serif;
+    font-size: clamp(2.3rem, 4vw, 3.5rem);
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.agpc-page .agpc-foundation .foundation-intro {
+    max-width: 540px;
+    margin: 0 auto;
+    color: var(--brand-light);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+/* Four-column editorial layout */
+
+.agpc-page .foundation-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-top: clamp(2.5rem, 5vw, 4rem);
+    border-top: 1px solid rgba(200, 217, 230, 0.3);
+    border-bottom: 1px solid rgba(200, 217, 230, 0.3);
+}
+
+.agpc-page .foundation-item {
+    position: relative;
+    min-width: 0;
+    padding: 2.25rem 1.5rem;
+    text-align: left;
+}
+
+.agpc-page .foundation-item + .foundation-item {
+    border-left: 1px solid rgba(200, 217, 230, 0.3);
+}
+
+/* Subtle editorial numbering */
+
+.agpc-page .foundation-number {
+    display: block;
+    margin-bottom: 1.5rem;
+    color: var(--accent-clay);
+    font-family: var(--font-heading, "DM Serif Display"), serif;
+    font-size: 1.6rem;
+    line-height: 1;
+}
+
+/* Consistent typography */
+
+.agpc-page .foundation-item h5 {
+    margin-bottom: 0.75rem;
+    color: var(--brand-white);
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.agpc-page .foundation-item p {
+    margin-bottom: 0;
+    color: var(--brand-light);
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 0.925rem;
+    line-height: 1.8;
+}
+
+/* Restrained hover effect */
+
+.agpc-page .foundation-item {
+    transition: background-color 0.25s ease;
+}
+
+.agpc-page .foundation-item:hover {
+    background: rgba(255, 255, 255, 0.045);
+}
+
+/* Tablet */
+
+@media (max-width: 991.98px) {
+    .agpc-page .foundation-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .agpc-page .foundation-item {
+        padding: 2rem;
+    }
+
+    .agpc-page .foundation-item:nth-child(3) {
+        border-left: 0;
+    }
+
+    .agpc-page .foundation-item:nth-child(n+3) {
+        border-top: 1px solid rgba(200, 217, 230, 0.3);
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 575.98px) {
+    .agpc-page .agpc-foundation {
+        padding: 4rem 1.25rem;
+    }
+
+    .agpc-page .foundation-grid {
+        grid-template-columns: 1fr;
+        margin-top: 2rem;
+    }
+
+    .agpc-page .foundation-item {
+        padding: 1.75rem 0.5rem;
+        text-align: center;
+    }
+
+    .agpc-page .foundation-item + .foundation-item {
+        border-top: 1px solid rgba(200, 217, 230, 0.3);
+        border-left: 0;
+    }
+
+    .agpc-page .foundation-number {
+        margin-bottom: 1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .agpc-page .foundation-item {
+        transition: none;
+    }
+}
+
+
+
+/* =====================================================
+   05. CHURCH CONSTITUTION
+===================================================== */
+
+.agpc-page .agpc-constitution {
+    position: relative;
+    padding: clamp(5rem, 9vw, 8rem) 1.5rem;
+    overflow: hidden;
+    background: var(--bg-light);
+    text-align: center;
+}
+
+/* Keep the content narrow and readable */
+
+.agpc-page .agpc-constitution .constitution-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Small editorial label */
+
+.agpc-page .agpc-constitution .section-eyebrow {
+    margin-bottom: 1rem;
+    color: var(--brand-primary);
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    line-height: 1.7;
+    text-transform: uppercase;
+}
+
+/* Main heading */
+
+.agpc-page .agpc-constitution h2 {
+    margin-bottom: 1.25rem;
+    color: var(--brand-dark);
+    font-family: var(--font-heading, "DM Serif Display"), serif;
+    font-size: clamp(2.25rem, 4vw, 3.25rem);
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+/* Supporting description */
+
+.agpc-page .agpc-constitution .constitution-description {
+    max-width: 560px;
+    margin: 0 auto 2rem;
+    color: var(--brand-dark);
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+/* Existing editorial link */
+
+.agpc-page .agpc-constitution .agpc-visit-link {
+    margin-top: 0.25rem;
+}
+
+/* Subtle ending detail */
+
+.agpc-page .agpc-constitution .constitution-bottom-line {
+    width: 64px;
+    height: 2px;
+    margin: clamp(3rem, 6vw, 5rem) auto 0;
+    background: var(--accent-clay);
+}
+
+@media (max-width: 575.98px) {
+    .agpc-page .agpc-constitution {
+        padding: 4.5rem 1.25rem;
+    }
+
+    .agpc-page .agpc-constitution h2 {
+        font-size: clamp(2.1rem, 8vw, 2.7rem);
+    }
+
+    .agpc-page .agpc-constitution .constitution-description {
+        font-size: 0.95rem;
+    }
+}
+
+
+
+/* =====================================================
+   06. VISION, MISSION AND VALUES
+===================================================== */
+
+.agpc-page #vision-mission {
+    padding: clamp(4.5rem, 8vw, 7rem) 1.5rem;
+    background: #EAF0F4;
+}
+
+/* Section introduction */
+
+.agpc-page #vision-mission .vision-heading {
+    max-width: 720px;
+    margin: 0 auto clamp(2.5rem, 5vw, 4rem);
+    text-align: center;
+}
+
+.agpc-page #vision-mission .section-eyebrow {
+    margin-bottom: 1rem;
+    color: var(--brand-primary);
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    line-height: 1.7;
+    text-transform: uppercase;
+}
+
+.agpc-page #vision-mission .vision-heading h2 {
+    margin-bottom: 1rem;
+    color: var(--brand-dark);
+    font-family: var(--font-heading, "DM Serif Display"), serif;
+    font-size: clamp(2.25rem, 4vw, 3.25rem);
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.agpc-page #vision-mission .vision-intro {
+    max-width: 580px;
+    margin: 0 auto;
+    color: var(--brand-dark);
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+/* Three-column layout */
+
+.agpc-page #vision-mission .vision-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 1.5rem;
+}
+
+/* Cards */
+
+.agpc-page #vision-mission .info-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: clamp(1.75rem, 3vw, 2.5rem);
+    border: 1px solid rgba(47, 65, 86, 0.1);
+    border-top: 3px solid var(--accent-clay);
+    border-radius: 4px 4px 16px 16px;
+    background: #FFFFFF;
+    box-shadow: 0 8px 24px rgba(47, 65, 86, 0.045);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.agpc-page #vision-mission .info-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 34px rgba(47, 65, 86, 0.09);
+}
+
+/* Icons */
+
+.agpc-page #vision-mission .info-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    margin-bottom: 1.75rem;
+    border-radius: 50%;
+    background: #EAF0F4;
+    color: var(--brand-dark);
+    font-size: 1.4rem;
+}
+
+/* Small card labels */
+
+.agpc-page #vision-mission .info-card-label {
+    margin-bottom: 0.75rem;
+    color: var(--brand-primary);
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    line-height: 1.7;
+}
+
+/* Card headings */
+
+.agpc-page #vision-mission .info-card h3 {
+    margin-bottom: 1.25rem;
+    color: var(--brand-dark);
+    font-family: var(--font-heading, "DM Serif Display"), serif;
+    font-size: clamp(1.65rem, 2.2vw, 2rem);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+/* Card body text */
+
+.agpc-page #vision-mission .info-card-copy {
+    flex: 1;
+}
+
+.agpc-page #vision-mission .info-card-copy p {
+    margin-bottom: 1rem;
+    color: #526575;
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.85;
+}
+
+.agpc-page #vision-mission .info-card-copy p:last-child {
+    margin-bottom: 0;
+}
+
+/* Mission and values statements */
+
+.agpc-page #vision-mission .mission-statement,
+.agpc-page #vision-mission .values-statement {
+    padding-top: 0.25rem;
+    color: var(--brand-dark);
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+/* Tablet */
+
+@media (max-width: 991.98px) {
+    .agpc-page #vision-mission .vision-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .agpc-page #vision-mission .info-card:first-child {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 575.98px) {
+    .agpc-page #vision-mission {
+        padding: 4rem 1.25rem;
+    }
+
+    .agpc-page #vision-mission .vision-heading {
+        margin-bottom: 2.5rem;
+    }
+
+    .agpc-page #vision-mission .vision-grid {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .agpc-page #vision-mission .info-card:first-child {
+        grid-column: auto;
+    }
+
+    .agpc-page #vision-mission .info-card {
+        padding: 1.75rem;
+    }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .agpc-page #vision-mission .info-card {
+        transition: none;
+    }
+
+    .agpc-page #vision-mission .info-card:hover {
+        transform: none;
+    }
+}
+
+
+
+/* =====================================================
+   07. OUR HISTORY
+===================================================== */
+
+.agpc-page .agpc-history {
+    padding: clamp(4.5rem, 8vw, 7rem) 1.5rem;
+    background: var(--bg-light);
+}
+
+/* Two-part editorial layout */
+
+.agpc-page .agpc-history .history-layout {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: clamp(2rem, 6vw, 6rem);
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+/* Heading */
+
+.agpc-page .agpc-history .history-heading .section-eyebrow {
+    margin-bottom: 1rem;
+    color: var(--brand-primary);
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    line-height: 1.7;
+    text-transform: uppercase;
+}
+
+.agpc-page .agpc-history .history-heading h2 {
+    margin-bottom: 0;
+    color: var(--brand-dark);
+    font-family: var(--font-heading, "DM Serif Display"), serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+/* Description and document link */
+
+.agpc-page .agpc-history .history-content > p {
+    max-width: 520px;
+    margin-bottom: 1.75rem;
+    color: #526575;
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+.agpc-page .agpc-history .agpc-visit-link {
+    margin-top: 0.25rem;
+}
+
+/* Decorative divider */
+
+.agpc-page .agpc-history .history-divider {
+    width: 100%;
+    height: 1px;
+    margin: clamp(3rem, 6vw, 5rem) auto 1.5rem;
+    background: var(--border-light);
+}
+
+/* Closing line */
+
+.agpc-page .agpc-history .history-note {
+    margin: 0;
+    color: var(--brand-primary);
+    font-family: var(--font-heading, "DM Serif Display"), serif;
+    font-size: clamp(1.15rem, 2vw, 1.4rem);
+    font-style: italic;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Tablet and mobile */
+
+@media (max-width: 767.98px) {
+    .agpc-page .agpc-history {
+        padding: 4rem 1.25rem;
+    }
+
+    .agpc-page .agpc-history .history-layout {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .agpc-page .agpc-history .history-heading h2 {
+        font-size: clamp(2.4rem, 9vw, 3.25rem);
+    }
+
+    .agpc-page .agpc-history .history-content > p {
+        margin-bottom: 1.5rem;
+    }
+
+    .agpc-page .agpc-history .history-divider {
+        margin-top: 3rem;
+    }
+}
+
+
+
+/* =====================================================
+   07. OUR LEADERSHIP
+===================================================== */
+
+.agpc-page .agpc-leadership {
+    position: relative;
+    padding: clamp(5rem, 8vw, 7rem) 1.5rem !important;
+    background: #FFFFFF;
+    text-align: center;;
+}
+
+/* Main section heading */
+
+.agpc-page .agpc-leadership .leadership-heading {
+    max-width: 700px;
+    margin: 0 auto 4rem;
+}
+
+.agpc-page .agpc-leadership h2 {
+    margin-bottom: 1rem;
+    color: var(--brand-dark);
+    font-family: var(--font-heading, "DM Serif Display"), serif;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+/* Leader name and title */
+
+.agpc-page .agpc-leadership .leader-info {
+    padding: 1rem 0.5rem 0;
+    text-align: center;
+}
+
+.agpc-page .agpc-leadership .leader-info h5 {
+    margin-bottom: 0.35rem;
+    color: var(--brand-dark, #2F4156);
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.agpc-page .agpc-leadership .leader-info p {
+    margin: 0;
+    color: #526575;
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+/* Remove the decorative underline from the main heading
+   because each team heading has its own underline */
+
+.agpc-page .agpc-leadership .leadership-heading h2::after {
+    display: none;
+}
+
+/* Team sections */
+
+.agpc-page .agpc-leadership .leadership-team {
+    margin-top: 4.5rem;
+}
+
+.agpc-page .agpc-leadership .leadership-team:first-of-type {
+    margin-top: 0;
+}
+
+/* Pastoral Team / Elder & Deacon Board headings */
+
+.agpc-page .agpc-leadership .leadership-team-heading {
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+
+.agpc-page .agpc-leadership .leadership-team-heading h3 {
+    margin-bottom: 1rem;
+    color: var(--brand-dark);
+    font-family: var(--font-heading, "DM Serif Display"), serif;
+    font-size: clamp(1.7rem, 3vw, 2.25rem);
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+/* Decorative underline */
+
+.agpc-page .agpc-leadership .leadership-heading-line {
+    width: 54px;
+    height: 2px;
+    margin: 0 auto;
+    background: var(--accent-clay, #C58D72);
+}
+
+/* Member grid */
+
+.agpc-page .agpc-leadership .leadership-team .row {
+    margin-top: 0 !important;
+    row-gap: 1.5rem;
+}
+
+/* Individual photo cards */
+
+.agpc-page .agpc-leadership .leader-card {
+    height: 100%;
+    overflow: visible;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    transition: none;
+}
+
+/* Portrait images */
+
+.agpc-page .agpc-leadership .leader-image {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    object-position: center;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* Member names and roles */
+
+.agpc-page .agpc-leadership .leader-info {
+    padding: 1.25rem 0.75rem;
+}
+
+.agpc-page .agpc-leadership .leader-info h5 {
+    margin-bottom: 0.4rem;
+    color: var(--brand-dark);
+    font-family: var(--font-body, "Roboto"), sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.agpc-page .agpc-leadership .leader-info p {
+    margin: 0;
+    color: var(--text-muted, #526575);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+
+/* Tablet */
+
+@media (max-width: 767.98px) {
+    .agpc-page .agpc-leadership {
+        padding: 4rem 1.25rem !important;
+    }
+
+    .agpc-page .agpc-leadership .leadership-heading {
+        margin-bottom: 3rem;
+    }
+
+    .agpc-page .agpc-leadership .leadership-team {
+        margin-top: 3.5rem;
+    }
+
+    .agpc-page .agpc-leadership .leadership-team-heading {
+        margin-bottom: 2rem;
+    }
+
+    .agpc-page .agpc-leadership .leader-info {
+        padding: 1rem 0.5rem;
+    }
+
+    .agpc-page .agpc-leadership .leader-info h5 {
+        font-size: 0.95rem;
+    }
+
+    .agpc-page .agpc-leadership .leader-info p {
+        font-size: 0.85rem;
+    }
+}
+
+/* Small phones */
+
+@media (max-width: 380px) {
+    .agpc-page .agpc-leadership {
+        padding-right: 1rem !important;
+        padding-left: 1rem !important;
+    }
+
+    .agpc-page .agpc-leadership .leader-info h5 {
+        font-size: 0.88rem;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .agpc-page .agpc-leadership .leader-card {
+        transition: none;
+    }
+
+    .agpc-page .agpc-leadership .leader-card:hover {
+        transform: none;
+    }
+}
+
+/* =========================================
+   AGPC CTA — MATCH HOMEPAGE COLOURS
+========================================= */
+
+.cta-section {
+    background: #F5EFEB;
+    color: #2F4156;
+    padding: clamp(3.5rem, 6vw, 5.5rem) 1.5rem;
+}
+
+/* CTA heading */
+.cta-section h2 {
+    color: #2F4156;
+    font-family: "DM Serif Display", serif;
+    font-weight: 400;
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    line-height: 1.15;
+    margin-bottom: 1rem;
+}
+
+/* CTA description */
+.cta-section p {
+    color: #526575;
+    font-family: "Roboto", sans-serif;
+    font-size: 1.15rem;
+    line-height: 1.8;
+}
+
+/* Social links */
+.cta-section .social-links a {
+    color: #2F4156;
+    text-decoration: none;
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.cta-section .social-links a:hover {
+    color: #B96F53;
+    transform: translateY(-2px);
+}
+
+/* Contact Us button */
+.cta-section .btn-cta {
+    background: #2F4156;
+    color: #FFF9F0;
+    border: 1px solid #2F4156;
+    border-radius: 999px;
+    padding: 0.85rem 1.8rem;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.25s ease,
+                border-color 0.25s ease,
+                transform 0.25s ease;
+}
+
+/* Button hover */
+.cta-section .btn-cta:hover {
+    background: #B96F53;
+    border-color: #B96F53;
+    color: #FFF9F0;
+    transform: translateY(-2px);
+}
+
+/* Keyboard accessibility */
+.cta-section a:focus-visible {
+    outline: 2px solid #B96F53;
+    outline-offset: 4px;
+}
+
+/* Spacing between CTA buttons */
+.agpc-cta-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Stack buttons with spacing on mobile */
+@media (max-width: 767.98px) {
+    .agpc-cta-actions {
+        flex-direction: column;
+        gap: 1rem;
+        margin-top: 1.5rem;
+    }
+}
+
+/* =========================================
+   AGPC CTA — MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767.98px) {
+
+    .cta-section {
+        padding: 3.5rem 1.25rem;
+        background: #F5EFEB;
+        color: #2F4156;
+    }
+
+    /* Heading */
+    .cta-section h2 {
+        font-family: "DM Serif Display", serif;
+        font-size: clamp(2.3rem, 9vw, 3rem);
+        line-height: 1.12;
+        margin-bottom: 1rem;
+        color: #2F4156;
+    }
+
+    /* Description */
+    .cta-section p {
+        max-width: 360px;
+        margin: 0 auto;
+        font-size: 1.05rem;
+        line-height: 1.75;
+        color: #526575;
+    }
+
+    /* Social links */
+    .cta-section .social-links {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin: 1.75rem 0 2rem;
+    }
+
+    .cta-section .social-links a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+
+        padding: 0.7rem 0.9rem;
+        min-width: 125px;
+
+        color: #2F4156;
+        background: transparent;
+        border: 1px solid #D9D4CD;
+        border-radius: 999px;
+
+        font-size: 0.95rem;
+        text-decoration: none;
+    }
+
+    .cta-section .social-links a i {
+        font-size: 1.15rem;
+    }
+
+    .cta-section .social-links a:hover {
+        color: #B96F53;
+        border-color: #B96F53;
+        transform: translateY(-2px);
+    }
+
+    /* Contact Us button */
+    .cta-section .btn-cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 100%;
+        max-width: 280px;
+        min-height: 50px;
+        padding: 0.85rem 1.5rem;
+
+        background: #2F4156;
+        color: #FFF9F0;
+        border: 1px solid #2F4156;
+        border-radius: 999px;
+
+        font-size: 1rem;
+        font-weight: 600;
+    }
+
+    .cta-section .btn-cta:hover {
+        background: #B96F53;
+        border-color: #B96F53;
+        color: #FFF9F0;
+    }
+
+    /* Accessible keyboard focus */
+    .cta-section a:focus-visible {
+        outline: 2px solid #B96F53;
+        outline-offset: 4px;
+    }
+}
+
+/* Smaller phones */
+@media (max-width: 380px) {
+
+    .cta-section {
+        padding: 3rem 1rem;
+    }
+
+    .cta-section .social-links {
+        gap: 0.6rem;
+    }
+
+    .cta-section .social-links a {
+        min-width: 115px;
+        padding: 0.65rem 0.75rem;
+        font-size: 0.9rem;
+    }
+}
+
+.agpc-page .agpc-foundation .section-eyebrow,
+.agpc-page .agpc-constitution .section-eyebrow,
+.agpc-page #vision-mission .section-eyebrow,
+.agpc-page .agpc-history .section-eyebrow {
+    color: #B96F53 !important;
+}

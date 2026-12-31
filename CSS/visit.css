@@ -1,0 +1,699 @@
+
+/* =========================================
+   VISIT US — HERO
+========================================= */
+
+.visit-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: clamp(4rem, 8vw, 7rem) 0;
+
+    /* Church photo with a light blue tint */
+    background:
+        linear-gradient(
+            135deg,
+            rgba(200, 217, 230, 0.88),
+            rgba(245, 239, 235, 0.78)
+        ),
+        url("../Images/Visit/Visit Us.jpg") center 45% / cover no-repeat;
+
+    color: var(--brand-dark);
+}
+
+.visit-hero .container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Small introductory label */
+.visit-eyebrow {
+    display: inline-block;
+    margin-bottom: 1.25rem;
+    color: #B96746;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    line-height: 1.6;
+}
+
+/* Main heading */
+.visit-hero h1 {
+    max-width: 680px;
+    margin-bottom: 1.25rem;
+    color: var(--brand-dark);
+    font-family: var(--font-heading);
+    font-size: clamp(2.6rem, 5vw, 4.6rem);
+    font-weight: 400;
+    line-height: 1.12;
+    letter-spacing: normal;
+    overflow-wrap: anywhere;
+}
+
+/* Supporting text */
+.visit-hero .visit-hero-text {
+    max-width: 530px;
+    margin-bottom: 2rem;
+    color: var(--brand-dark);
+    font-size: clamp(1rem, 1.5vw, 1.15rem);
+    line-height: 1.85;
+}
+
+/* Buttons */
+.visit-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.85rem;
+}
+
+.visit-btn-primary,
+.visit-btn-secondary {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.3rem;
+    border: 1px solid var(--brand-light);
+    border-radius: 999px;
+    padding: 0.85rem 1.6rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease,
+                color 0.2s ease,
+                transform 0.2s ease;;
+}
+
+.visit-btn-primary {
+    background: var(--brand-dark);
+    border-color: var(--brand-dark);
+    color: var(--brand-white);
+}
+
+.visit-btn-primary:hover {
+    background: var(--brand-primary);
+    border-color: var(--brand-primary);
+    color: var(--brand-white);
+    transform: translateY(-2px);
+}
+
+.visit-btn-secondary {
+    background: rgba(255, 255, 255, 0.35);
+    border-color: var(--brand-dark);
+    color: var(--brand-dark);
+}
+
+.visit-btn-secondary:hover {
+    background: var(--brand-white);
+    color: var(--brand-dark);
+    transform: translateY(-2px);
+}
+
+/* Decorative artwork */
+.visit-hero-art {
+    position: relative;
+    display: grid;
+    min-height: 340px;
+    place-items: center;
+    isolation: isolate;
+}
+
+.visit-art-circle {
+    position: absolute;
+    z-index: -1;
+    width: min(88%, 350px);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--brand-light);
+opacity: 0.85;
+}
+
+.visit-art-card {
+    width: min(100%, 350px);
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+    border: 1px solid rgba(47, 65, 86, 0.08);
+    border-radius: var(--radius-large);
+    background: var(--brand-white);
+    box-shadow: var(--shadow-image);
+    transform: rotate(-3deg);
+}
+
+.visit-art-symbol {
+    display: block;
+    margin-bottom: 1.5rem;
+    color: var(--brand-primary);
+    font-size: 3.5rem;
+    line-height: 1;
+}
+
+.visit-art-card p {
+    margin-bottom: 0.45rem;
+    color: var(--brand-dark);
+    font-size: clamp(1.15rem, 2vw, 1.45rem);
+    font-weight: 600;
+    line-height: 1.45;
+}
+
+.visit-art-reference {
+    display: block;
+    margin-top: 1.75rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-light);
+    color: var(--brand-primary);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* Decorative dots */
+.visit-art-dot {
+    position: absolute;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background: var(--brand-primary);
+}
+
+.dot-one {
+    top: 12%;
+    right: 12%;
+}
+
+.dot-two {
+    bottom: 12%;
+    left: 8%;
+    width: 12px;
+    height: 12px;
+    background: var(--accent-clay);
+}
+
+
+/* =========================================
+   VISIT US — SERVICE INFORMATION
+========================================= */
+
+.visit-info-section {
+    padding: 5rem 1.5rem;
+    background: var(--bg-light, #F8F5F1);
+}
+
+.visit-section-heading {
+    max-width: 650px;
+    margin: 0 auto 3rem;
+}
+
+.visit-section-heading h2 {
+    margin-bottom: 1rem;
+    color: var(--brand-dark, #2F4156);
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.visit-section-heading > p {
+    margin: 0;
+    color: var(--brand-primary, #567C8D);
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.visit-info-card {
+    height: 100%;
+    padding: 2rem;
+    border: 1px solid var(--border-light, #E8E2DC);
+    border-radius: 18px;
+    background: var(--brand-white, #FFFFFF);
+    box-shadow: 0 6px 22px rgba(47, 65, 86, 0.045);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.visit-info-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(47, 65, 86, 0.09);
+}
+
+.visit-info-icon {
+    display: grid;
+    width: 54px;
+    height: 54px;
+    margin-bottom: 1.5rem;
+    place-items: center;
+    border-radius: 15px;
+    background: var(--brand-light, #C8D9E6);
+    color: var(--brand-dark, #2F4156);
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.visit-info-card h3 {
+    margin-bottom: 1.25rem;
+    color: var(--brand-dark, #2F4156);
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.visit-service-time {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--border-light, #E8E2DC);
+    color: var(--brand-dark, #2F4156);
+}
+
+.visit-service-time span {
+    color: var(--brand-primary, #567C8D);
+}
+
+.visit-service-time strong {
+    font-size: 0.95rem;
+}
+
+.visit-card-note {
+    margin: 1.25rem 0 0;
+    color: var(--brand-primary, #567C8D);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.visit-card-description {
+    margin-bottom: 1.5rem;
+    color: var(--brand-dark, #2F4156);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.visit-card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--brand-primary, #567C8D);
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.visit-card-link:hover {
+    color: var(--brand-dark, #2F4156);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+/* Mobile spacing */
+
+@media (max-width: 767.98px) {
+    .visit-info-section {
+        padding: 3.5rem 1rem;
+    }
+
+    .visit-section-heading {
+        margin-bottom: 2rem;
+    }
+
+    .visit-info-card {
+        padding: 1.5rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .visit-info-card {
+        transition: none;
+    }
+}
+
+
+/* =========================================
+   VISIT US — UPDATED WORSHIP LAYOUT
+========================================= */
+
+.visit-service-grid {
+    margin-bottom: 1.5rem;
+}
+
+/* Main service cards */
+.visit-service-card {
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid rgba(47, 65, 86, 0.07);
+    border-radius: 18px;
+    background: #FFFFFF;
+    box-shadow: 0 8px 24px rgba(47, 65, 86, 0.05);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.visit-service-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px rgba(47, 65, 86, 0.09);
+}
+
+/* Coloured header strip */
+.visit-service-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem 1.5rem;
+}
+
+.visit-service-mandarin .visit-service-header {
+    background: var(--accent-soft);
+}
+
+.visit-service-english .visit-service-header {
+    background: var(--brand-light);
+}
+
+.visit-service-header h3 {
+    margin: 0;
+    color: #203D50;
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(1.6rem, 2.5vw, 2rem);
+}
+
+/* Circular icon */
+.visit-service-icon {
+    display: grid;
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    place-items: center;
+    border-radius: 50%;
+    background: #B96746;
+    color: #FFFFFF;
+    font-size: 1.6rem;
+}
+
+.visit-service-english .visit-service-icon {
+    background: #365C70;
+}
+
+/* Service details */
+.visit-service-body {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 1.5rem 1.25rem;
+}
+
+.visit-service-detail {
+    min-width: 0;
+    padding: 0 1rem;
+}
+
+.visit-service-detail + .visit-service-detail {
+    border-left: 1px solid #E8E2DC;
+}
+
+.visit-service-detail h4 {
+    margin-bottom: 0.65rem;
+    color: #203D50;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.visit-service-detail p {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.45rem;
+    margin: 0;
+    color: #61717B;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Parent / cry room information */
+.visit-family-note,
+.visit-children-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.25rem;
+    padding: 1.5rem;
+    border-radius: 16px;
+}
+
+.visit-family-note {
+    margin-bottom: 1rem;
+    background: var(--brand-beige);
+}
+
+.visit-children-card {
+    background: var(--brand-light);
+}
+
+.visit-small-icon {
+    display: grid;
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    place-items: center;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.7);
+    color: #77708E;
+    font-size: 1.7rem;
+}
+
+.visit-children-card .visit-small-icon {
+    color: #617763;
+}
+
+.visit-family-note h3,
+.visit-children-card h3 {
+    margin: 0 0 0.5rem;
+    color: #203D50;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.visit-family-note p,
+.visit-children-card p {
+    margin: 0;
+    color: #52616B;
+    font-size: 0.95rem;
+    line-height: 1.75;
+}
+
+.visit-children-time {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin-bottom: 0.5rem !important;
+}
+
+.visit-children-time strong {
+    color: #365C70;
+}
+
+
+/* =========================================
+   VISIT US — GETTING HERE
+========================================= */
+
+.visit-location-section {
+    padding: 5rem 1.5rem;
+    margin-bottom: 2rem;
+    background: var(--brand-beige);
+}
+
+.visit-location-section .visit-section-heading {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.visit-location-details {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+}
+
+.visit-location-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.4rem 0;
+    border-bottom: 1px solid #DED8D0;
+}
+
+.visit-location-item:first-child {
+    padding-top: 0;
+}
+
+.visit-location-item:last-child {
+    border-bottom: none;
+}
+
+.visit-location-icon {
+    display: grid;
+    width: 46px;
+    height: 46px;
+    flex: 0 0 46px;
+    place-items: center;
+    border-radius: 14px;
+    background: #DCE8EE;
+    color: #365C70;
+    font-size: 1.4rem;
+}
+
+/* Keep the icons consistent across phones and browsers */
+.visit-location-icon i {
+    display: block;
+    line-height: 1;
+}
+
+.visit-location-item h3 {
+    margin: 0 0 0.45rem;
+    color: #203D50;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.visit-location-item p {
+    margin: 0;
+    color: #52616B;
+    font-size: 0.94rem;
+    line-height: 1.75;
+}
+
+/* Map card */
+.visit-map-card {
+    overflow: hidden;
+    height: 100%;
+    border: 1px solid #E1DAD1;
+    border-radius: 18px;
+    background: #FFFFFF;
+    box-shadow: 0 8px 25px rgba(47, 65, 86, 0.07);
+}
+
+.visit-map-card iframe {
+    display: block;
+    width: 100%;
+    min-height: 400px;
+    height: 100%;
+    border: 0;
+}
+
+.visit-map-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1.25rem;
+}
+
+.visit-map-footer strong {
+    color: #203D50;
+}
+
+.visit-map-footer p {
+    margin: 0.35rem 0 0;
+    color: #61717B;
+    font-size: 0.9rem;
+}
+
+.visit-map-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.7rem 1rem;
+    border: 1px solid #B96746;
+    border-radius: 999px;
+    color: #A45C40;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease,
+                color 0.2s ease;
+}
+
+.visit-map-link:hover {
+    background: #B96746;
+    color: #FFFFFF;
+}
+
+
+/* =========================================
+   VISIT US — MOBILE
+========================================= */
+
+@media (max-width: 767.98px) {
+    .visit-hero {
+        padding: 3.5rem 0 2.5rem;
+    }
+
+    .visit-hero h1 {
+        font-size: clamp(2.4rem, 10vw, 3.4rem);
+    }
+
+    .visit-hero-art {
+        min-height: 290px;
+        margin-top: 0.5rem;
+    }
+
+    .visit-art-card {
+        transform: rotate(-2deg);
+    }
+
+    .visit-location-section {
+        padding: 3.5rem 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .visit-map-card iframe {
+        min-height: 320px;
+    }
+
+    .visit-map-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+/* Mobile layout */
+@media (max-width: 575.98px) {
+    .visit-service-header {
+        padding: 1rem;
+    }
+
+    .visit-service-body {
+        padding: 1.25rem 0.5rem;
+    }
+
+    .visit-service-detail {
+        padding: 0 0.65rem;
+    }
+
+    .visit-service-detail h4 {
+        font-size: 0.9rem;
+    }
+
+    .visit-service-detail p {
+        font-size: 0.82rem;
+    }
+
+    .visit-family-note,
+    .visit-children-card {
+        gap: 0.85rem;
+        padding: 1.15rem;
+    }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    .visit-btn-primary,
+    .visit-btn-secondary {
+        transition: none;
+    }
+   
+   .visit-service-card {
+        transition: none;
+    }
+}

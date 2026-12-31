@@ -1,0 +1,475 @@
+
+/* =====================================================
+   CONNECT PAGE — EDITORIAL DESIGN
+   Matches AGPC Homepage Visual Identity
+===================================================== */
+
+.hero-connect,
+.content-section {
+    --connect-ink: #2F4156;
+    --connect-clay: #B96F53;
+    --connect-cream: #F5EFEB;
+    --connect-paper: #FAF6F0;
+    --connect-blue: #567C8D;
+}
+
+/* =====================================================
+   1. CONNECT HERO
+===================================================== */
+
+.hero-connect {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 48vh;
+    padding: clamp(5rem, 9vw, 8rem) 1.5rem;
+
+    background:
+        radial-gradient(
+            ellipse at 85% 15%,
+            rgba(200, 217, 230, 0.45),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #F5EFEB,
+            #FAF6F0
+        ) !important;
+
+    color: var(--connect-ink);
+}
+
+/* Decorative organic shape */
+.hero-connect::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    width: 300px;
+    height: 300px;
+
+    right: -90px;
+    top: -100px;
+
+    border-radius: 42% 58% 63% 37% / 43% 40% 60% 57%;
+
+    background: #E6B49D;
+    opacity: 0.25;
+
+    transform: rotate(25deg);
+}
+
+.hero-connect::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+
+    width: 180px;
+    height: 180px;
+
+    left: -70px;
+    bottom: -80px;
+
+    border-radius: 58% 42% 37% 63% / 40% 60% 40% 60%;
+
+    background: #C8D9E6;
+    opacity: 0.35;
+}
+
+.hero-connect .container {
+    max-width: 950px;
+}
+
+.hero-connect h1 {
+    margin-bottom: 1.25rem;
+
+    color: var(--connect-ink);
+
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+}
+
+.hero-connect p {
+    max-width: 650px;
+    margin: 0 auto;
+
+    color: #526575;
+
+    font-family: "Roboto", sans-serif;
+    font-size: clamp(1.15rem, 2vw, 1.5rem);
+    line-height: 1.8;
+}
+
+/* =====================================================
+   2. CONTACT INFORMATION
+===================================================== */
+
+.content-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    padding: clamp(4rem, 7vw, 7rem) 1.5rem;
+
+    background:
+        radial-gradient(
+            ellipse at 5% 20%,
+            rgba(200, 217, 230, 0.25),
+            transparent 32%
+        ),
+        #FFFFFF;
+}
+
+/* Contact information row */
+.content-section > .container > .row:first-child {
+    max-width: 1100px;
+    margin: 0 auto 5rem;
+}
+
+/* Individual contact columns */
+.content-section > .container > .row:first-child > div {
+    position: relative;
+    padding: 1.5rem 2rem;
+}
+
+/* Subtle separators rather than individual boxes */
+.content-section > .container > .row:first-child > div:not(:last-child)::after {
+    content: "";
+    position: absolute;
+
+    top: 20%;
+    right: 0;
+
+    width: 1px;
+    height: 60%;
+
+    background: #E5D9CF;
+}
+
+.content-section h5 {
+    margin-bottom: 1rem;
+
+    color: var(--connect-clay);
+
+    font-family: "Roboto", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+}
+
+.content-section > .container > .row:first-child p {
+    margin: 0;
+
+    color: var(--connect-ink);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+/* =====================================================
+   3. SOCIAL MEDIA
+===================================================== */
+
+.content-section > .container > .row:nth-child(2) {
+    position: relative;
+
+    max-width: 850px;
+    margin: 0 auto 6rem;
+    padding: 3rem 1rem;
+
+    border-top: 1px solid #E5D9CF;
+    border-bottom: 1px solid #E5D9CF;
+}
+
+.content-section > .container > .row:nth-child(2) h5 {
+    margin-bottom: 1.75rem;
+
+    color: var(--connect-ink);
+
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(2rem, 3vw, 2.8rem);
+    font-weight: 400;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+/* Rounded social buttons */
+.content-section .btn-outline-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 125px;
+    padding: 12px 25px;
+
+    border: 1px solid #B96F53;
+    border-radius: 999px;
+
+    background: transparent;
+    color: #2F4156;
+
+    font-family: "Roboto", sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.content-section .btn-outline-primary:hover {
+    border-color: #2F4156;
+    background: #2F4156;
+    color: #FFF9F0;
+
+    transform: translateY(-3px);
+}
+
+/* =====================================================
+   4. CONTACT FORM — EDITORIAL STYLE
+===================================================== */
+
+.content-section > .container > .row:last-child {
+    position: relative;
+
+    max-width: 950px;
+    margin: 0 auto;
+
+    padding: clamp(2rem, 5vw, 4rem);
+
+    background: #FAF6F0;
+    border-radius: 4px 70px 4px 4px;
+}
+
+/* Form heading */
+.content-section > .container > .row:last-child h5 {
+    margin-bottom: 2.5rem !important;
+
+    color: #2F4156;
+
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+
+    text-transform: none;
+}
+
+/* Form layout */
+#contactForm {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Form inputs */
+#contactForm .form-control {
+    width: 100%;
+    min-height: 55px;
+
+    padding: 14px 18px;
+
+    border: 1px solid #DDD5CB;
+    border-radius: 12px;
+
+    background: #FFFFFF;
+    color: #2F4156;
+
+    font-family: "Roboto", sans-serif;
+    font-size: 1rem;
+
+    box-shadow: none;
+
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+/* Textarea */
+#contactForm textarea.form-control {
+    min-height: 160px;
+    resize: vertical;
+}
+
+/* Input focus */
+#contactForm .form-control:focus {
+    border-color: #B96F53;
+
+    box-shadow: 0 0 0 3px rgba(185, 111, 83, 0.12);
+
+    outline: none;
+}
+
+/* Placeholder */
+#contactForm .form-control::placeholder {
+    color: #89939B;
+    opacity: 1;
+}
+
+/* =====================================================
+   5. PRIMARY SEND BUTTON
+===================================================== */
+
+#contactForm .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 150px;
+    padding: 13px 35px;
+
+    border: 1px solid #2F4156;
+    border-radius: 999px;
+
+    background: #2F4156;
+    color: #FFF9F0;
+
+    font-family: "Roboto", sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+
+    box-shadow: 0 8px 20px rgba(47, 65, 86, 0.12);
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+#contactForm .btn-primary:hover {
+    border-color: #B96F53;
+    background: #B96F53;
+    color: #FFFFFF;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 12px 25px rgba(185, 111, 83, 0.2);
+}
+
+#contactForm .btn-primary:focus-visible,
+.content-section .btn-outline-primary:focus-visible {
+    outline: 2px solid #B96F53;
+    outline-offset: 4px;
+}
+
+/* =====================================================
+   6. FOOTER
+===================================================== */
+
+.footer {
+    padding: 3.5rem 1.5rem;
+
+    background: #2F4156;
+    color: #F5EFEB;
+}
+
+.footer p {
+    margin-bottom: 0.8rem;
+
+    color: rgba(245, 239, 235, 0.85);
+
+    font-family: "Roboto", sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.footer a {
+    color: #E6B49D;
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.footer a:hover {
+    color: #FFFFFF;
+}
+
+/* =====================================================
+   7. RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 767.98px) {
+
+    .hero-connect {
+        min-height: 40vh;
+        padding: 5rem 1.25rem;
+    }
+
+    .hero-connect h1 {
+        font-size: clamp(2.8rem, 10vw, 4rem);
+    }
+
+    .content-section {
+        padding: 3.5rem 1.25rem;
+    }
+
+    /* Stack contact details without boxes */
+    .content-section > .container > .row:first-child {
+        margin-bottom: 3.5rem;
+    }
+
+    .content-section > .container > .row:first-child > div {
+        padding: 1.5rem 0;
+    }
+
+    .content-section > .container > .row:first-child > div:not(:last-child)::after {
+        top: auto;
+        right: 20%;
+        bottom: 0;
+
+        width: 60%;
+        height: 1px;
+    }
+
+    .content-section > .container > .row:nth-child(2) {
+        margin-bottom: 4rem;
+        padding: 2.5rem 0;
+    }
+
+    .content-section .btn-outline-primary {
+        min-width: 115px;
+        padding: 11px 20px;
+    }
+
+    .content-section > .container > .row:last-child {
+        padding: 2.5rem 1.25rem;
+        border-radius: 4px 45px 4px 4px;
+    }
+
+    .content-section > .container > .row:last-child h5 {
+        font-size: 2.3rem;
+    }
+
+    #contactForm .btn-primary {
+        width: 100%;
+    }
+
+    .footer {
+        padding: 2.5rem 1.25rem;
+    }
+}
+
+/* =====================================================
+   8. REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-connect *,
+    .content-section *,
+    .footer * {
+        transition: none !important;
+        animation: none !important;
+    }
+}

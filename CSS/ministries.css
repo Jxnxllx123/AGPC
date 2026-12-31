@@ -1,0 +1,531 @@
+
+/* ================================================
+   EDITORIAL MINISTRIES PAGE
+================================================ */
+
+.ministries-editorial {
+    background: var(--brand-beige);
+    color: var(--brand-dark);
+}
+
+.editorial-hero {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(5rem, 12vw, 10rem) 1.5rem;
+    background: var(--brand-dark);
+    color: var(--brand-beige);
+}
+
+.editorial-hero-inner {
+    position: relative;
+    max-width: var(--content-max-width);
+    margin: 0 auto;
+}
+
+.editorial-hero .section-eyebrow {
+    color: var(--accent-clay);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+.editorial-hero h1 {
+    max-width: 950px;
+    margin: 2rem 0;
+    color: var(--brand-beige);
+    font-size: clamp(3.5rem, 9vw, 7.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.04em;
+}
+
+.editorial-hero-bottom {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-top: 3rem;
+}
+
+.editorial-hero-intro {
+    max-width: 480px;
+    font-size: var(--text-lead);
+}
+
+.editorial-discover {
+    color: var(--accent-clay);
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.editorial-discover:hover {
+    color: var(--brand-light);
+}
+
+.editorial-hero-note {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    color: var(--accent-clay);
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    transform: rotate(8deg);
+}
+
+/* Editorial section */
+
+.editorial-section {
+    padding: var(--editorial-section-padding, 5rem) 1.5rem;
+    border-bottom: 1px solid var(--border-light);
+    background: var(--brand-beige);
+}
+
+.editorial-section:nth-child(even) {
+    background: var(--brand-white);
+}
+
+.editorial-inner {
+    max-width: var(--content-max-width);
+    margin: 0 auto;
+}
+
+.editorial-spread {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4rem);
+}
+
+.editorial-section:nth-child(even) .editorial-spread {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+}
+
+.editorial-section:nth-child(even) .editorial-copy {
+    order: 2;
+}
+
+.editorial-section:nth-child(even) .editorial-media {
+    order: 1;
+}
+
+/* Typography */
+
+.editorial-kicker {
+    margin-bottom: 1.25rem;
+    color: var(--brand-primary);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+}
+
+.editorial-title {
+    max-width: 12ch;
+    margin-bottom: 1.5rem;
+    color: var(--brand-dark);
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 5.5vw, 5.5rem);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.035em;
+}
+
+.editorial-intro {
+    max-width: 36rem;
+    color: var(--text-muted);
+    font-size: var(--text-lead);
+    line-height: 1.7;
+}
+
+.editorial-caption {
+    margin-top: 0.85rem;
+    color: var(--text-muted);
+    font-size: var(--text-caption);
+    line-height: 1.5;
+}
+
+/* Photography */
+
+.editorial-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+}
+
+/* Sub-ministry navigation */
+
+.editorial-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin: 2rem 0;
+}
+
+.editorial-tab {
+    padding: 0.65rem 1rem;
+    border: 1px solid var(--brand-primary);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--brand-dark);
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: background-color 180ms ease,
+                color 180ms ease;
+}
+
+.editorial-tab:hover {
+    background: var(--brand-light);
+}
+
+.editorial-tab.is-active {
+    border-color: var(--brand-dark);
+    background: var(--brand-dark);
+    color: var(--brand-white);
+}
+
+.editorial-panel {
+    max-width: 38rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border-light);
+}
+
+.editorial-panel h3 {
+    margin-bottom: 0.75rem;
+    font-family: var(--font-heading);
+    font-size: var(--text-h3);
+}
+
+.editorial-panel p {
+    color: var(--text-muted);
+}
+
+
+
+
+/* ========================================
+   MINISTRY PHOTO COLLAGE
+======================================== */
+
+/* Four-picture collage */
+.editorial-collage {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+
+    gap: 22px;
+
+    width: 100%;
+    aspect-ratio: 4 / 3;
+
+    padding: 18px;
+    overflow: visible;
+}
+
+/* Individual Polaroid photographs */
+.editorial-collage .editorial-image {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    min-width: 0;
+    min-height: 0;
+
+    padding: 10px 10px 30px;
+
+    background: #fffdf8;
+    border: none;
+    border-radius: 2px;
+
+    object-fit: cover;
+
+    box-shadow:
+        0 18px 30px rgb(0 0 0 / 22%),
+       0 8px 14px rgb(0 0 0 / 15%),
+       0 2px 5px rgb(0 0 0 / 10%);
+
+    transition:
+        transform 300ms ease,
+        box-shadow 300ms ease;
+}
+
+/* Natural photograph arrangement */
+.editorial-collage .editorial-image:nth-child(odd) {
+    transform: rotate(-2.5deg);
+}
+
+.editorial-collage .editorial-image:nth-child(even) {
+    transform: rotate(2.5deg);
+}
+
+/* ========================================
+   ONE PICTURE - LARGE POLAROID
+======================================== */
+
+.editorial-collage.layout-one {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    aspect-ratio: 4 / 3;
+
+    padding: 15px;
+}
+
+.editorial-collage.layout-one .editorial-image {
+    width: 75%;
+    height: 95%;
+
+    padding: 12px 12px 48px;
+
+    background: #fffdf8;
+
+    object-fit: cover;
+
+    transform: rotate(-4deg);
+
+    box-shadow:
+        0 18px 30px rgb(0 0 0 / 22%),
+        0 8px 14px rgb(0 0 0 / 15%),
+        0 2px 5px rgb(0 0 0 / 10%);
+}
+
+/* ========================================
+   TWO PICTURES
+======================================== */
+
+.editorial-collage.layout-two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: 1fr;
+}
+
+/* ========================================
+   THREE PICTURES
+======================================== */
+
+.editorial-collage.layout-many:has(
+    .editorial-image:nth-child(3):last-child
+) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+}
+
+.editorial-collage.layout-many:has(
+    .editorial-image:nth-child(3):last-child
+) .editorial-image:first-child {
+    grid-row: span 2;
+}
+
+/* ========================================
+   FOUR OR MORE PICTURES
+======================================== */
+
+.editorial-collage.layout-many:not(
+    :has(.editorial-image:nth-child(3):last-child)
+) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+}
+
+/* ========================================
+   HOVER EFFECT
+======================================== */
+
+.editorial-collage .editorial-image:hover {
+    position: relative;
+    z-index: 5;
+
+    transform: rotate(0deg) scale(1.05);
+
+    box-shadow:
+        0 18px 30px rgb(0 0 0 / 22%),
+        0 8px 14px rgb(0 0 0 / 12%);
+}
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 576px) {
+
+    .editorial-collage {
+        gap: 13px;
+        padding: 10px;
+        aspect-ratio: 4 / 3;
+    }
+
+    .editorial-collage .editorial-image {
+        padding: 6px 6px 20px;
+    }
+
+    .editorial-collage.layout-one .editorial-image {
+        width: 80%;
+        height: 95%;
+        padding: 8px 8px 35px;
+    }
+
+}
+
+
+/* Fellowship editorial details */
+
+#fellowship {
+    position: relative;
+    overflow: hidden;
+}
+
+#fellowship .editorial-copy {
+    position: relative;
+    z-index: 1;
+}
+
+#fellowship .editorial-media {
+    position: relative;
+    padding: 1rem 1rem 2.5rem;
+    background: var(--brand-white);
+    transform: rotate(1.5deg);
+    box-shadow: 0 8px 30px rgb(47 65 86 / 8%);
+}
+
+#fellowship .editorial-collage .editorial-image {
+    aspect-ratio: auto;
+}
+
+#fellowship .editorial-caption {
+    margin: 1rem 0 0;
+    font-size: 0.9rem;
+}
+
+#fellowship .editorial-stamp {
+    position: absolute;
+    right: -1rem;
+    bottom: 5rem;
+    display: grid;
+    width: 100px;
+    height: 100px;
+    place-content: center;
+    border: 1px solid var(--brand-dark);
+    border-radius: 50%;
+    background: var(--accent-clay);
+    color: var(--brand-dark);
+    font-size: 0.7rem;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    transform: rotate(10deg);
+}
+
+#fellowship .panel-eyebrow {
+    color: var(--brand-primary);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+
+
+
+
+@media (max-width: 767.98px) {
+    #fellowship .editorial-media {
+        margin: 0.5rem;
+    }
+
+    #fellowship .editorial-stamp {
+        width: 82px;
+        height: 82px;
+        right: -0.5rem;
+        font-size: 0.65rem;
+    }
+}
+
+
+
+/* Responsive */
+
+@media (max-width: 767.98px) {
+    .editorial-hero {
+        padding: 5rem 1.25rem;
+    }
+
+    .editorial-hero-note {
+        position: static;
+        display: inline-block;
+        margin-top: 1rem;
+    }
+
+    .editorial-spread,
+    .editorial-section:nth-child(even) .editorial-spread {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2rem;
+    }
+
+    .editorial-section:nth-child(even) .editorial-copy,
+    .editorial-section:nth-child(even) .editorial-media {
+        order: initial;
+    }
+
+    .editorial-section {
+        padding: 4rem 1.25rem;
+    }
+
+    .editorial-title {
+        font-size: clamp(2.75rem, 11vw, 4rem);
+    }
+
+    .editorial-image {
+        aspect-ratio: 4 / 3;
+    }
+
+    .editorial-tabs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 0.75rem;
+    }
+
+    .editorial-tab {
+        flex-shrink: 0;
+    }
+}
+
+
+
+/* ================================================ EDITORIAL MINISTRY LAYOUT ================================================ */
+
+/* Desktop: image and text side by side */ .editorial-spread { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 4rem; }
+
+/* Keep images consistent */ .editorial-media { position: relative; min-width: 0; }
+
+.editorial-image { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+
+/* Alternate image and text sides on larger screens */ @media (min-width: 768px) { .editorial-section:nth-of-type(even) .editorial-media { order: 2; }
+
+.editorial-section:nth-of-type(even) .editorial-copy {
+    order: 1;
+}
+
+
+}
+
+/* Mobile: image first, content underneath */ @media (max-width: 767px) { .editorial-spread { grid-template-columns: 1fr; gap: 2rem; }
+
+.editorial-media,
+.editorial-copy {
+    order: initial;
+}
+
+.editorial-image {
+    aspect-ratio: 16 / 10;
+}
+
+.editorial-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+
+}

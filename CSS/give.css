@@ -1,0 +1,406 @@
+/* =====================================================
+   08. GIVE — Give.html
+
+   01. Page hero
+   02. Scripture section
+   03. Offering methods
+   04. Thank-you section
+   05. Responsive styles
+===================================================== */
+
+
+/* -----------------------------------------------------
+   01. PAGE HERO
+----------------------------------------------------- */
+
+.hero-give {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(5rem, 10vw, 9rem) 1.5rem !important;
+    background:
+           linear-gradient(
+               90deg,
+               rgba(35, 49, 65, 0.86) 0%,
+               rgba(35, 49, 65, 0.70) 55%,
+               rgba(35, 49, 65, 0.45) 100%
+           ),
+           url("../Images/Give/Offerings.jpg");
+
+    background-size: cover;
+    background-position: center 45%;
+    background-repeat: no-repeat;
+    text-align: center;
+   
+}
+
+.hero-give .container {
+    position: relative;
+    z-index: 1;
+    max-width: 850px;
+}
+
+.hero-give h1 {
+    margin-bottom: 1.25rem;
+    color: #FFFFFF;
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(3.5rem, 7vw, 5.5rem);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+}
+
+.hero-give p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #F0F3F5;
+    font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+    line-height: 1.8;
+}
+
+/* Mobile hero */
+@media (max-width: 767.98px) {
+    .hero-give {
+        min-height: 350px;
+        padding: 5rem 1.25rem !important;
+        background-position: center;
+    }
+
+    .hero-give h1 {
+        font-size: clamp(3rem, 12vw, 4rem);
+    }
+}
+
+
+/* -----------------------------------------------------
+   02. SCRIPTURE — QUIET EDITORIAL STYLE
+----------------------------------------------------- */
+
+.offering-verse {
+    position: relative;
+    padding: clamp(3.5rem, 6vw, 5rem) 1.5rem !important;
+    background: #FFFFFF;
+    text-align: center;
+}
+
+.offering-verse .container {
+    max-width: 760px !important;
+}
+
+.offering-verse .verse-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    color: var(--accent-clay);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+/* Subtle decorative lines */
+.offering-verse .verse-label::before,
+.offering-verse .verse-label::after {
+    content: "";
+    width: 28px;
+    height: 1px;
+    background: var(--accent-clay);
+    opacity: 0.6;
+}
+
+.offering-verse .verse-text {
+    margin-bottom: 1.25rem;
+    color: var(--brand-dark);
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(1.2rem, 2vw, 1.55rem);
+    font-weight: 400;
+    line-height: 1.75;
+}
+
+.offering-verse .verse-reference {
+    display: inline-block;
+    color: var(--brand-primary);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+
+
+/* -----------------------------------------------------
+   03. OFFERING METHODS
+----------------------------------------------------- */
+
+.offering-methods {
+    background: #FFFFFF !important;
+    padding-top: clamp(3.5rem, 6vw, 5rem) !important;
+    padding-bottom: clamp(3.5rem, 6vw, 5rem) !important;
+}
+
+.offering-methods > .container {
+    max-width: 1180px !important;
+}
+
+.offering-methods .section-eyebrow {
+    margin-bottom: 0.9rem;
+    color: var(--accent-clay);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.offering-methods h2 {
+    margin-bottom: 1.25rem;
+    color: var(--brand-dark);
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(2.4rem, 4vw, 3.2rem);
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    text-align: center;
+}
+
+.offering-methods .offering-intro {
+    max-width: 720px;
+    margin: 0 auto 3rem;
+    color: #64717D;
+    text-align: center;
+    line-height: 1.9;
+}
+
+
+/* Offering cards */
+
+.offering-card {
+    position: relative;
+}
+
+.offering-card {
+    overflow: hidden;
+    height: 100%;
+    border: 1px solid #E8E2DC !important;
+    border-radius: 18px !important;
+    background-color: #FFFFFF;
+    box-shadow: 0 5px 22px rgba(47, 65, 86, 0.04) !important;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.offering-card::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--brand-primary);
+    content: "";
+}
+
+.offering-card:hover {
+    transform: translateY(-5px);
+    border-color: #C8D9E6 !important;
+    box-shadow: 0 14px 32px rgba(47, 65, 86, 0.09) !important;
+}
+
+.offering-card .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: clamp(1.5rem, 2.5vw, 2.25rem);
+}
+
+.offering-card h5 {
+    margin-bottom: 1.1rem;
+    color: var(--brand-dark);
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.offering-card p {
+    margin-bottom: 0;
+    color: #5E6B77;
+    font-size: 0.98rem;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+
+/* Banking and cheque details */
+
+.offering-card .offering-detail-label {
+    color: var(--brand-dark);
+    font-weight: 600;
+}
+
+
+/* PayNow card */
+
+.offering-card.paynow-card .card-body {
+    align-items: center;
+    text-align: center;
+}
+
+.paynow-card .paynow-uen {
+    margin-bottom: 1rem;
+    color: var(--brand-dark);
+    font-weight: 600;
+}
+
+.paynow-card .paynow-qr {
+    display: block;
+    width: 175px;
+    max-width: 100%;
+    height: auto;
+    margin: 0.5rem auto 0;
+    padding: 0.35rem;
+    border: 1px solid #E8E2DC;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    object-fit: contain;
+}
+
+.paynow-card .paynow-caption {
+    margin-top: 1rem;
+    color: #64717D;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+
+/* -----------------------------------------------------
+THANK-YOU SECTION — SOFT CIRCULAR ACCENT 
+----------------------------------------------------- */
+
+.give-thanks { 
+   position: relative; 
+   isolation: isolate; 
+   overflow: hidden; 
+   padding: clamp(4.5rem, 8vw, 6.5rem) 1.5rem !important; 
+   background: #FFFFFF !important; 
+   text-align: center; 
+}
+
+/* Large, soft brand-light circle */ 
+.give-thanks::before { 
+   position: absolute; 
+   z-index: -1; 
+   top: 50%; 
+   left: 50%; 
+   width: min(650px, 90vw);
+   height: 360px; 
+   border-radius: 50%; 
+   background: var(--brand-light); 
+   opacity: 0.45; 
+   filter: blur(50px); 
+   transform: translate(-50%, -50%); 
+   content: ""; 
+   pointer-events: none; 
+}
+
+/* Small decorative circle */ 
+.give-thanks::after { 
+   position: absolute; 
+   z-index: -1; 
+   top: 15%; 
+   right: 15%; 
+   width: 85px; 
+   height: 85px; 
+   border: 1px solid var(--brand-light); 
+   border-radius: 50%; 
+   opacity: 0.8; 
+   content: ""; 
+   pointer-events: none; 
+}
+
+.give-thanks .container { 
+   position: relative; 
+   z-index: 1; 
+   max-width: 760px; 
+}
+
+.give-thanks h2 { 
+   margin-bottom: 1.25rem;
+    color: var(--brand-dark) !important;
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(2.6rem, 5vw, 3.75rem);
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+}
+
+.give-thanks p { 
+   max-width: 650px; 
+   margin: 0 auto; 
+   color: #5E6B77; 
+   font-size: 1.05rem; 
+   line-height: 1.9; 
+}
+
+
+/* -----------------------------------------------------
+   05. RESPONSIVE STYLES
+----------------------------------------------------- */
+
+@media (max-width: 767.98px) {
+
+    .hero-give {
+        padding: 5rem 1.25rem !important;
+    }
+
+    .hero-give h1 {
+        margin-bottom: 1rem;
+    }
+
+    .offering-verse {
+        padding: 4rem 1.25rem !important;
+    }
+
+    .offering-verse .verse-text {
+        line-height: 1.7;
+    }
+
+    .offering-methods {
+        padding: 4rem 1.25rem !important;
+    }
+
+    .offering-methods .offering-intro {
+        margin-bottom: 2.5rem;
+    }
+
+    .offering-card .card-body {
+        padding: 1.75rem;
+    }
+
+    .offering-card:hover {
+        transform: none;
+    }
+
+    .give-thanks {
+        padding: 4rem 1.25rem !important;
+    }
+
+   .offering-verse .verse-label {
+    gap: 0.6rem;
+    letter-spacing: 0.13em;
+   }
+   
+   .offering-verse .verse-label::before,
+   .offering-verse .verse-label::after {
+       width: 18px;
+   }
+}
+
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    .offering-card {
+        transition: none;
+    }
+}
+
