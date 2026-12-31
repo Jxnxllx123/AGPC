@@ -1,0 +1,538 @@
+<html>
+    <head>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        
+        <link rel="stylesheet" href="CSS/global.css">
+        <link href="CSS/style.css" type="text/css" rel="stylesheet">
+        <link rel="stylesheet" href="CSS/homepage.css">
+        
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        
+        <!-- Swiper CSS -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"/>
+
+        <!-- Swiper JS -->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+    </head>
+
+    <body>
+        <!--
+            Everything visible on the webpage goes inside here.
+            This includes text, images, buttons, and anything else people can see and click.
+            Think of this as the "body" of the page — what the visitor actually sees on screen.
+        -->
+
+        <!-- 
+            LANGUAGE TOGGLE GUIDE:
+            - The button at the end of the navbar switches between English and Chinese.
+            - Each text item has a data-en="English text" and data-zh="Chinese text".
+            - To change a label, just update those attributes. Example:
+                <a data-en="Home" data-zh="首页">Home</a>
+        -->
+
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg myNav">
+            <div class="container-fluid d-flex justify-content-between align-items-center">
+                <!-- Logo on the LEFT -->
+                <a class="navbar-brand d-flex align-items-center customlink" href="index.html">
+                    <img src="Images/agpc-logo-new-a3-crop_orig.jpg" alt="Church Logo" class="navbar-logo">
+                    <span class="navbar-text"data-en="Abundant Grace Presbyterian Church"
+                      data-zh="嘉恩堂长老会">
+                    Abundant Grace Presbyterian Church</span>
+                </a>
+
+                <!-- This wrapper contains all nav links and toggle button on the RIGHT -->
+                <div class="d-flex align-items-center">
+                <!-- Navbar toggler (for small screens) -->
+                <button class="navbar-toggler me-3" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Collapsible nav links -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                    <!-- Your nav items here -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="Visit-Us.html" data-en="Visit Us" data-zh="来访我们">Visit Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Sermons.html" data-en="Sermons" data-zh="讲道">Sermons</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Events.html" data-en="Events" data-zh="活动">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Give.html" data-en="Give" data-zh="奉献">Give</a>
+                    </li>
+
+                    <!-- Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false" data-en="About Us" data-zh="关于我们">About Us</a>
+                        <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="AGPC.html" data-en="AGPC" data-zh="嘉恩堂">AGPC</a></li>
+                        <li><a class="dropdown-item" href="Ministries.html" data-en="Ministries" data-zh="事工">Ministries</a></li>
+                        <li><a class="dropdown-item" href="Connect.html" data-en="Connect" data-zh="联系我们">Connect</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Language toggle -->
+                    <li class="nav-item">
+                        <button
+                            class="lang-toggle"
+                            id="languageToggle"
+                            type="button"
+                            aria-label="Switch language"
+                            aria-pressed="false"
+                        >
+                            <span class="lang-toggle-option" data-lang="en">EN</span>
+                            <span class="lang-toggle-option" data-lang="zh">中文</span>
+                            <span class="lang-toggle-slider" aria-hidden="true"></span>
+                        </button>
+                    </li>
+                    </ul>
+                </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- HERO SECTION -->
+        <section class="hero-section hero-homepage">
+            <div class="container hero-content">
+        
+                <div class="hero-eyebrow">
+                    <span class="hero-eyebrow-line"></span>
+                    <span data-en="A CHURCH FAMILY IN SINGAPORE"
+                          data-zh="新加坡的教会大家庭">
+                        A CHURCH FAMILY IN SINGAPORE
+                    </span>
+                    <span class="hero-eyebrow-line"></span>
+                </div>
+        
+                <h1 data-en="Welcome to Abundant Grace Presbyterian Church"
+                    data-zh="欢迎来到长老会嘉恩堂">
+                    Welcome to Abundant Grace Presbyterian Church
+                </h1>
+        
+                <p class="hero-subtitle"
+                   data-en="A community growing in faith, love and service."
+                   data-zh="在信仰、爱与服事中一同成长的群体。">
+                    A community growing in faith, love and service.
+                </p>
+        
+                <div class="hero-note">
+                    <i class="bi bi-heart" aria-hidden="true"></i>
+                    <span data-en="Come as you are. Grow with us."
+                          data-zh="欢迎您来，与我们一同成长。">
+                        Come as you are. Grow with us.
+                    </span>
+                </div>
+        
+            </div>
+    
+        </section>
+
+        
+        <!-- ABOUT / VISION + SUNDAY WORSHIP -->
+        <section class="who-we-are-section">
+            <div class="container">
+        
+                <!-- Artistic Who We Are Introduction -->
+                <div class="who-intro-art">
+                    <div class="who-art-photo">
+                        <img
+                            src="Images/Main Page/AGPC (1).jpg"
+                            alt="Our church community growing together in faith"
+                            class="who-art-image"
+                        >
+                    </div>
+                    
+                    <article class="who-paper-card">
+                        <!-- Paperclip slightly overlapping the photo's corner -->
+                        <span class="who-paper-tape" aria-hidden="true"></span>
+
+                        <div class="who-paper-eyebrow">
+                            <span class="who-paper-dot"></span>
+                            <span data-en="WELCOME TO AGPC"
+                                  data-zh="欢迎来到嘉恩堂">
+                                WELCOME TO AGPC
+                            </span>
+                        </div>
+                    
+                        <h2 data-en="Who We Are"
+                            data-zh="我们是谁">
+                            Who We Are
+                        </h2>
+                    
+                        <p class="who-paper-intro"
+                           data-en="Abundant Grace Presbyterian Church is a Christ-centered community committed to worship, discipleship and mission."
+                           data-zh="长老会嘉恩堂是一个以基督为中心的群体，致力于敬拜、门徒训练和宣教。">
+                            Abundant Grace Presbyterian Church is a Christ-centered
+                            community committed to worship, discipleship and mission.
+                        </p>
+                    
+                        <p class="who-paper-welcome"
+                           data-en="A welcoming church family where you can grow in faith, build meaningful relationships and serve together."
+                           data-zh="这是一个温暖的教会大家庭，让您在信仰中成长、建立真挚的关系，并一同服事。">
+                            A welcoming church family where you can grow in faith,
+                            build meaningful relationships and serve together.
+                        </p>
+                    
+                        <a href="Visit Us.html" class="who-paper-link">
+                            <span data-en="VISIT US" data-zh="来访我们">
+                                VISIT US
+                            </span>
+                            <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                        </a>
+                    
+                        <span class="who-paper-doodle" aria-hidden="true">〰</span>
+                    
+                    </article>
+
+                
+                </div>
+
+        
+                <!-- Sunday Worship -->
+                <div class="who-we-are-schedule">
+        
+                    <div class="schedule-heading">
+                        <span class="schedule-eyebrow"
+                              data-en="JOIN OUR CHURCH FAMILY"
+                              data-zh="加入我们的教会大家庭">
+                            JOIN OUR CHURCH FAMILY
+                        </span>
+                        <h3 data-en="Sunday Worship"
+                            data-zh="主日崇拜">
+                            Sunday Worship
+                        </h3>
+                        <p data-en="We'd love to welcome you to worship with us."
+                           data-zh="我们诚挚欢迎您与我们一同敬拜。">
+                            We'd love to welcome you to worship with us.
+                        </p>
+                    </div>
+                    
+                    
+                    <div class="schedule-grid">
+                    
+                        <article class="schedule-card">
+                            <div class="schedule-time">9:00 AM</div>
+                            <div class="schedule-details">
+                                <h4 data-en="Mandarin Service" data-zh="华语崇拜">
+                                    Mandarin Service
+                                </h4>
+                                <p data-en="Level 2 Main Hall" data-zh="二楼大堂">
+                                    Level 2 Main Hall
+                                </p>
+                    
+                                <div class="schedule-divider"></div>
+                    
+                                <h4 data-en="English Sunday School" data-zh="英语主日学">
+                                    English Sunday School
+                                </h4>
+                                <p data-en="Classrooms" data-zh="课室">
+                                    Classrooms
+                                </p>
+                            </div>
+                        </article>
+                    
+                        <article class="schedule-card">
+                            <div class="schedule-time">11:00 AM</div>
+                            <div class="schedule-details">
+                                <h4 data-en="English Service" data-zh="英语崇拜">
+                                    English Service
+                                </h4>
+                                <p data-en="Level 2 Main Hall" data-zh="二楼大堂">
+                                    Level 2 Main Hall
+                                </p>
+                    
+                                <div class="schedule-divider"></div>
+                    
+                                <h4 data-en="Mandarin Sunday School" data-zh="华语主日学">
+                                    Mandarin Sunday School
+                                </h4>
+                                <p data-en="Classrooms" data-zh="课室">
+                                    Classrooms
+                                </p>
+                            </div>
+                        </article>
+                    
+                    </div>
+                    
+                    <div class="schedule-family-notes">
+                        <div>
+                            <i class="bi bi-people" aria-hidden="true"></i>
+                            <div>
+                                <h4 data-en="Children's Sunday School"
+                                    data-zh="儿童主日学">
+                                    Children's Sunday School
+                                </h4>
+                                <p data-en="10:30 AM – 11:30 AM · Classrooms"
+                                   data-zh="上午10:30 – 11:30 · 课室">
+                                    10:30 AM – 11:30 AM · Classrooms
+                                </p>
+                            </div>
+                        </div>
+                    
+                        <div>
+                            <i class="bi bi-heart" aria-hidden="true"></i>
+                            <div>
+                                <h4 data-en="Cry Room" data-zh="婴儿安静室">
+                                    Cry Room
+                                </h4>
+                                <p data-en="Level 3" data-zh="三楼">
+                                    Level 3
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- UPCOMING SERMONS -->
+        <section class="content-section py-5 sermons-section">
+        <div class="container">
+            <h2 class="text-center mb-5" data-en="Latest Sermons" data-zh="最新讲道">Latest Sermons</h2>
+            <div id="latest-sermons" class="row g-4"></div>
+
+            <div class="text-center mt-4">
+                <a href="Sermons.html" class="events-view-all">
+                    <span data-en="PAST SERMONS"
+                          data-zh="过往讲道">
+                        PAST SERMONS
+                    </span>
+                    <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+        </section>
+
+       
+        <!-- UPCOMING EVENTS — TWO-CARD EDITORIAL LAYOUT -->
+        <section class="content-section events-section">
+            <div class="container events-showcase">
+                <div class="row g-4 g-lg-5 align-items-center">
+        
+                    <!-- LEFT: FIXED TYPOGRAPHY -->
+                    <div class="col-lg-4 events-intro">
+        
+                        <div class="events-eyebrow">
+                            <span class="events-eyebrow-dot"></span>
+                            <span data-en="LIFE AT AGPC"
+                                  data-zh="嘉恩堂生活">
+                                LIFE AT AGPC
+                            </span>
+                        </div>
+        
+                        <h2 class="events-heading">
+                            <span data-en="See what's " data-zh="看看接下来"></span>
+                            <span data-en="next." data-zh="有什么活动。">next.</span>
+                        </h2>
+        
+                        <p class="events-description"
+                           data-en="A place to gather, grow and do life together. Come and be part of our community."
+                           data-zh="让我们相聚、成长，一起分享生活。欢迎加入我们的群体。">
+                            A place to gather, grow and do life together.
+                            Come and be part of our community.
+                        </p>
+        
+                        <a href="Events.html" class="events-view-all">
+                            <span data-en="EXPLORE ALL EVENTS"
+                                  data-zh="探索所有活动">
+                                EXPLORE ALL EVENTS
+                            </span>
+                            <i class="bi bi-arrow-up-right"
+                               aria-hidden="true"></i>
+                        </a>
+        
+                        <div class="events-side-note">
+                            <span class="events-side-line"></span>
+                            <span data-en="THERE'S A PLACE FOR YOU"
+                                  data-zh="这里有属于你的位置">
+                                THERE'S A PLACE FOR YOU
+                            </span>
+                        </div>
+        
+                    </div>
+        
+                    <!-- RIGHT: TWO-CARD SLIDESHOW -->
+                    <div class="col-lg-8 events-gallery">
+        
+                        <div class="swiper upcoming-events-swiper">
+        
+                            <div class="swiper-wrapper" id="upcoming-events">
+                                <!-- Populated by events-ui.js -->
+                            </div>
+        
+                            <div class="events-carousel-footer">        
+                                <div class="events-navigation">
+                                    <button class="events-arrow events-prev"
+                                            type="button"
+                                            aria-label="Previous event">
+                                        <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                                    </button>
+                                    
+                                    <button class="events-arrow events-next"
+                                            type="button"
+                                            aria-label="Next event">
+                                        <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                                    </button>
+                                </div>
+        
+                            </div>
+                        </div>
+        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+                
+        
+        <!-- ANNOUNCEMENTS SECTION -->
+        <section class="announcements-section">
+        
+            <div class="container">
+        
+                <!-- Section Heading -->
+                <div class="announcements-heading">
+        
+                    <div class="announcements-eyebrow">
+                        <span class="announcements-eyebrow-dot"></span>
+                        <span data-en="STAY IN THE LOOP"
+                              data-zh="最新消息">
+                            STAY IN THE LOOP
+                        </span>
+                    </div>
+        
+                    <h2 data-en="What's Happening"
+                        data-zh="教会最新消息">
+                        What's Happening
+                    </h2>
+        
+                    <p data-en="Discover the latest announcements and updates from our church family."
+                       data-zh="了解我们教会大家庭的最新公告与消息。">
+                        Discover the latest announcements and updates
+                        from our church family.
+                    </p>
+        
+                </div>
+        
+                <!-- Poster Carousel -->
+                <div class="announcements-gallery">
+        
+                    <div class="swiper announcements-swiper">
+        
+                        <div class="swiper-wrapper" id="announcements-list">
+                            <!-- Posters populated by announcements-ui.js -->
+                        </div>
+        
+                    </div>
+        
+                    <!-- Carousel Navigation -->
+                    <div class="announcements-controls">
+        
+                        <div class="announcements-pagination"></div>
+        
+                        <div class="announcements-navigation">
+        
+                            <button class="announcements-prev"
+                                    type="button"
+                                    aria-label="Previous announcement">
+                                <i class="bi bi-arrow-left"></i>
+                            </button>
+        
+                            <button class="announcements-next"
+                                    type="button"
+                                    aria-label="Next announcement">
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+        
+                        </div>
+        
+                    </div>
+        
+                </div>
+        
+            </div>
+        
+        </section>
+
+
+
+        <!-- CALL TO ACTION -->
+        <section class="cta-section text-center"> 
+            <div class="container"> 
+                <h2 data-en="Get Connected" data-zh="与我们联系">Get Connected</h2> 
+                <p data-en="We would love to walk this faith journey with you" data-zh="我们很乐意与你一同走这段信仰之旅"> We would love to walk this faith journey with you</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/abundantgracepresbyterian" target="_blank" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                        <span data-en="Facebook" data-zh="脸书">Facebook</span>
+                    </a>
+                
+                    <a href="https://www.instagram.com/YOURPAGE" target="_blank" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                        <span data-en="Instagram" data-zh="IG">Instagram</span>
+                    </a>
+                
+                    <a href="https://www.youtube.com/YOURCHANNEL" target="_blank" aria-label="YouTube">
+                        <i class="bi bi-youtube"></i>
+                        <span data-en="YouTube" data-zh="YT">YouTube</span>
+                    </a>
+                </div>
+                <a href="Connect.html" class="btn btn-cta" data-en="Contact Us" data-zh="联系我们">Contact Us</a> 
+            </div> 
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="container text-center">
+                <p>© Abundant Grace Presbyterian Church</p>
+                <p>Address: 240 Jalan Kayu, Singapore 799464</p>
+                <p>
+                    Tel: +65 6556 2492 |
+                    Email: abundantgrace@agpc.net.sg
+                </p>
+                <p>
+                    Copyright © 2012 - 2025 Abundant Grace Presbyterian Church.
+                    All Rights Reserved. UEN: T13SS0122H
+                </p>
+                <p>Member of The Presbyterian Church in Singapore</p>
+            </div>
+        </footer>
+
+       
+        <!-- Utils first -->
+        <script src="utils.js"></script>
+        
+        <!-- DATA FIRST -->
+        <script src="sermons-data.js"></script>
+        <script src="events-data.js"></script>
+        <script src="announcements-data.js"></script>
+        
+        <!-- THEN UI -->
+        <script src="sermons-ui.js"></script>
+        <script src="events-ui.js"></script>
+        <script src="announcements-ui.js"></script>
+
+        
+    </body>
+</html>

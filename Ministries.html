@@ -1,0 +1,776 @@
+<html>
+    <head>
+        
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+        
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        
+        <link rel="stylesheet" href="CSS/global.css">
+        <link href="CSS/style.css" type="text/css" rel="stylesheet">
+        <link rel="stylesheet" href="CSS/ministries.css">
+        
+        <!-- Utils first -->
+        <script src="utils.js"></script>
+
+        <!--  DATA FIRST -->
+        <script src="sermons-data.js"></script>
+        <script src="events-data.js"></script>
+        <script src="fellowship-data.js"></script>
+        <script src="sundayschool-data.js"></script>
+        <script src="studentcare-data.js"></script>
+        <script src="music-data.js"></script>
+        <script src="outreach-data.js"></script>
+        <script src="prayercare-data.js"></script>
+
+        <!--  THEN UI -->
+        <script src="sermons-ui.js"></script>
+        <script src="events-ui.js"></script>
+        <script src="ministries-ui.js"></script>
+        <script src="ministries-editorial.js"></script>
+
+    </head>
+
+    <body>
+        <!--
+            Everything visible on the webpage goes inside here.
+            This includes text, images, buttons, and anything else people can see and click.
+            Think of this as the "body" of the page — what the visitor actually sees on screen.
+        -->
+
+        <!-- 
+            LANGUAGE TOGGLE GUIDE:
+            - The button at the end of the navbar switches between English and Chinese.
+            - Each text item has a data-en="English text" and data-zh="Chinese text".
+            - To change a label, just update those attributes. Example:
+                <a data-en="Home" data-zh="首页">Home</a>
+        -->
+
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg myNav">
+            <div class="container-fluid d-flex justify-content-between align-items-center">
+                <!-- Logo on the LEFT -->
+                <a class="navbar-brand d-flex align-items-center customlink" href="index.html">
+                    <img src="Images/agpc-logo-new-a3-crop_orig.jpg" alt="Church Logo" class="navbar-logo">
+                    <span class="navbar-text"data-en="Abundant Grace Presbyterian Church"
+                      data-zh="嘉恩堂长老会">
+                    Abundant Grace Presbyterian Church</span>
+                </a>
+
+                <!-- This wrapper contains all nav links and toggle button on the RIGHT -->
+                <div class="d-flex align-items-center">
+                <!-- Navbar toggler (for small screens) -->
+                <button class="navbar-toggler me-3" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Collapsible nav links -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                    <!-- Your nav items here -->
+                    <li class="nav-item">
+                        <a class="nav-link" href="Visit-Us.html" data-en="Visit Us" data-zh="来访我们">Visit Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Sermons.html" data-en="Sermons" data-zh="讲道">Sermons</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Events.html" data-en="Events" data-zh="活动">Events</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Give.html" data-en="Give" data-zh="奉献">Give</a>
+                    </li>
+
+                    <!-- Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false" data-en="About Us" data-zh="关于我们">About Us</a>
+                        <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="AGPC.html" data-en="AGPC" data-zh="嘉恩堂">AGPC</a></li>
+                        <li><a class="dropdown-item" href="Ministries.html" data-en="Ministries" data-zh="事工">Ministries</a></li>
+                        <li><a class="dropdown-item" href="Connect.html" data-en="Connect" data-zh="联系我们">Connect</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Language toggle -->
+                    <li class="nav-item">
+                        <button
+                            class="lang-toggle"
+                            id="languageToggle"
+                            type="button"
+                            aria-label="Switch language"
+                            aria-pressed="false"
+                        >
+                            <span class="lang-toggle-option" data-lang="en">EN</span>
+                            <span class="lang-toggle-option" data-lang="zh">中文</span>
+                            <span class="lang-toggle-slider" aria-hidden="true"></span>
+                        </button>
+                    </li>
+                    </ul>
+                </div>
+                </div>
+            </div>
+        </nav>
+
+       <!-- MINISTRIES HERO -->
+        <section class="ministries-hero editorial-hero">
+            <div class="editorial-hero-inner">
+        
+                <p class="section-eyebrow"
+                   data-en="AGPC · PEOPLE · PURPOSE · COMMUNITY"
+                   data-zh="嘉恩堂 · 人群 · 使命 · 团契">
+                    AGPC · PEOPLE · PURPOSE · COMMUNITY
+                </p>
+        
+                <h1 data-en="There's a place for you here."
+                    data-zh="这里，有属于你的位置。">
+                    There's a place for you here.
+                </h1>
+        
+                <div class="editorial-hero-bottom">
+                    <p class="editorial-hero-intro"
+                       data-en="Different stories. Shared faith.
+                       One community growing together."
+                       data-zh="不同的故事，共同的信仰，
+                       在团契中一起成长。">
+                        Different stories. Shared faith.
+                        One community growing together.
+                    </p>
+        
+                    <a href="#fellowship"
+                       class="editorial-discover"
+                       data-en="EXPLORE OUR MINISTRIES ↓"
+                       data-zh="探索我们的事工 ↓">
+                        EXPLORE OUR MINISTRIES ↓
+                    </a>
+                </div>
+        
+                <span class="editorial-hero-note"
+                      data-en="Come as you are."
+                      data-zh="诚心欢迎每一位。"
+                      aria-hidden="true">
+                    Come as you are.
+                </span>
+        
+            </div>
+        </section>
+
+        <!-- FELLOWSHIP MINISTRY -->
+        <section class="editorial-section" id="fellowship">
+            <div class="editorial-inner">
+                <div class="editorial-spread">
+        
+                    <!-- IMAGE -->
+                    <div class="editorial-media">
+                        <!-- JavaScript will render the selected tab's photo collage here -->
+                        <div class="editorial-collage" id="fellowshipCollage">
+                            <img
+                                src="Images/Ministries/fellowship.png"
+                                class="editorial-image"
+                                alt="Members of AGPC gathering in fellowship">
+                        </div>
+                    
+                        <p class="editorial-caption" data-en="Little moments. Lasting connections."
+                           data-zh="点滴相聚，建立长久情谊。">
+                            Little moments. Lasting connections.
+                        </p>
+                    </div>
+        
+                    <!-- CONTENT -->
+                    <div class="editorial-copy">
+                        <p class="editorial-kicker"
+                           data-en="OUR MINISTRIES · 01"
+                           data-zh="我们的事工 · 01">
+                            OUR MINISTRIES · 01
+                        </p>
+        
+                        <h2 class="editorial-title"
+                            data-en="Fellowship groups."
+                            data-zh="团契小组。">
+                            Fellowship groups.
+                        </h2>
+                        
+                        <p class="editorial-intro"
+                           data-en="Grow in faith, build friendships and find a community that feels like home."
+                           data-zh="在信仰中成长，建立友谊，并找到一个像家一样温暖的群体。">
+                            Grow in faith, build friendships and find
+                            a community that feels like home.
+                        </p>
+
+                        <!-- TABS -->
+                        <div class="editorial-tabs"
+                             role="group"
+                             aria-label="Fellowship groups">
+        
+                            <button
+                                class="editorial-tab is-active"
+                                type="button"
+                                data-ministry="fellowship"
+                                data-panel="youth"
+                                aria-pressed="true"
+                                data-en="Youth"
+                                data-zh="青年团契">
+                                Youth
+                            </button>
+        
+                            <button
+                                class="editorial-tab"
+                                type="button"
+                                data-ministry="fellowship"
+                                data-panel="young-adults"
+                                aria-pressed="false"
+                                data-en="Young Adults"
+                                data-zh="成年青年团契">
+                                Young Adults
+                            </button>
+        
+                            <button
+                                class="editorial-tab"
+                                type="button"
+                                data-ministry="fellowship"
+                                data-panel="evening"
+                                aria-pressed="false"
+                                data-en="Evening Fellowship"
+                                data-zh="晚堂团契">
+                                Evening Fellowship
+                            </button>
+                        </div>
+        
+                        <!-- TAB CONTENT -->
+                        <div class="editorial-panel"
+                             aria-live="polite">
+        
+                            <p class="panel-eyebrow"
+                               data-panel-eyebrow
+                               data-en="FIND YOUR PEOPLE"
+                               data-zh="寻找属于你的团契">
+                                FIND YOUR PEOPLE
+                            </p>
+        
+                            <h3
+                                data-en="A place to belong."
+                                data-zh="找到归属的地方。">
+                                A place to belong.
+                            </h3>
+        
+                            <p data-panel-description data-en="Grow in faith and build friendships."
+                                data-zh="在信仰中成长，建立友谊。">
+                                Grow in faith and build friendships.
+                            </p>
+        
+                        </div>
+                    </div>
+        
+                </div>
+            </div>
+        </section>
+
+
+        <!-- MUSIC MINISTRY -->
+        <section class="editorial-section" id="music">
+            <div class="editorial-inner">
+                <div class="editorial-spread">
+        
+                    <!-- IMAGE -->
+                    <div class="editorial-media">
+                    
+                        <div class="editorial-collage layout-one">
+                            <img
+                                src="Images/Ministries/Choir.jpeg"
+                                class="editorial-image"
+                                alt="Music ministry at AGPC">
+                        </div>
+                    
+                        <p class="editorial-caption"
+                           data-en="Many voices. One song."
+                           data-zh="众声合一，同颂赞美。">
+                            Many voices. One song.
+                        </p>
+                    
+                    </div>
+        
+                    <!-- CONTENT -->
+                    <div class="editorial-copy">
+        
+                        <p class="editorial-kicker"
+                           data-en="OUR MINISTRIES · 02"
+                           data-zh="我们的事工 · 02">
+                            OUR MINISTRIES · 02
+                        </p>
+        
+                        <h2 class="editorial-title"
+                            data-en="Many voices, one song."
+                            data-zh="众声合一，同颂赞美。">
+                            Many voices, one song.
+                        </h2>
+        
+                        <p class="editorial-intro"
+                           data-en="Discover how music brings our church together in worship, learning and service."
+                           data-zh="透过敬拜、学习与服事，探索音乐如何凝聚教会。">
+                            Discover how music brings our church together
+                            in worship, learning and service.
+                        </p>
+        
+                        <!-- TABS -->
+                        <div class="editorial-tabs"
+                             role="group"
+                             aria-label="Music ministry">
+        
+                            <button class="editorial-tab is-active"
+                                    type="button"
+                                    data-ministry="music"
+                                    data-panel="worship"
+                                    aria-pressed="true"
+                                    data-en="Worship Music"
+                                    data-zh="崇拜音乐">
+                                Worship Music
+                            </button>
+        
+                            <button class="editorial-tab"
+                                    type="button"
+                                    data-ministry="music"
+                                    data-panel="music-education"
+                                    aria-pressed="false"
+                                    data-en="Music Education"
+                                    data-zh="音乐教育">
+                                Music Education
+                            </button>
+        
+                        </div>
+        
+                        <!-- TAB CONTENT -->
+                        <div class="editorial-panel" aria-live="polite">
+        
+                            <p class="panel-eyebrow"
+                               data-panel-eyebrow
+                               data-en="WORSHIP THROUGH MUSIC"
+                               data-zh="以音乐敬拜">
+                                WORSHIP THROUGH MUSIC
+                            </p>
+        
+                            <h3 data-panel-title
+                                data-en="Many voices, one song."
+                                data-zh="众声合一，同颂赞美。">
+                                Many voices, one song.
+                            </h3>
+        
+                            <p data-panel-description
+                               data-en="Our worship team, choir and pianists use their musical gifts to enrich worship and glorify God."
+                               data-zh="敬拜团、诗班和司琴运用音乐恩赐，丰富崇拜并荣耀上帝。">
+                                Our worship team, choir and pianists use their
+                                musical gifts to enrich worship and glorify God.
+                            </p>
+        
+                        </div>
+                    </div>
+        
+                </div>
+            </div>
+        </section>
+
+
+        <!-- EDUCATION MINISTRY -->
+        <section class="editorial-section" id="education">
+            <div class="editorial-inner">
+                <div class="editorial-spread">
+        
+                    <div class="editorial-media">
+                    
+                        <div class="editorial-collage" id="educationCollage">
+                            <img
+                                src="Images/Ministries/education.png"
+                                class="editorial-image"
+                                alt="Bible learning and education ministry">
+                        </div>
+                    
+                        <p class="editorial-caption"
+                           data-en="Growing together in God's Word."
+                           data-zh="在上帝的话语中一同成长。">
+                            Growing together in God's Word.
+                        </p>
+                    
+                    </div>
+        
+                    <div class="editorial-copy">
+                        <p class="editorial-kicker"
+                           data-en="OUR MINISTRIES · 03"
+                           data-zh="我们的事工 · 03">
+                            OUR MINISTRIES · 03
+                        </p>
+        
+                        <h2 class="editorial-title"
+                            data-en="Rooted in truth."
+                            data-zh="扎根真理。">
+                            Rooted in truth.
+                        </h2>
+        
+                        <p class="editorial-intro"
+                           data-en="Discover God's Word and grow in understanding, faith and community."
+                           data-zh="透过上帝的话语，在认识、信仰与团契中不断成长。">
+                            Discover God's Word and grow in understanding,
+                            faith and community.
+                        </p>
+        
+                        <div class="editorial-tabs" role="group"
+                             aria-label="Education ministry">
+                            <button class="editorial-tab is-active"
+                                    type="button"
+                                    data-ministry="education"
+                                    data-panel="sunday-school"
+                                    aria-pressed="true"
+                                    data-en="Sunday School"
+                                    data-zh="主日学">
+                                Sunday School
+                            </button>
+        
+                            <button class="editorial-tab"
+                                    type="button"
+                                    data-ministry="education"
+                                    data-panel="bible-study"
+                                    aria-pressed="false"
+                                    data-en="Bible Study"
+                                    data-zh="查经">
+                                Bible Study
+                            </button>
+                        </div>
+        
+                        <div class="editorial-panel" aria-live="polite">
+                            <p class="panel-eyebrow"
+                               data-panel-eyebrow
+                               data-en="GROWING IN GOD'S WORD"
+                               data-zh="在上帝的话语中成长">
+                                GROWING IN GOD'S WORD
+                            </p>
+        
+                            <h3 data-panel-title
+                                data-en="Growing in God's Word."
+                                data-zh="在上帝的话语中成长。">
+                                Growing in God's Word.
+                            </h3>
+        
+                            <p data-panel-description
+                               data-en="Explore opportunities to learn about the Bible and grow in faith."
+                               data-zh="透过圣经学习，在信仰中不断成长。">
+                                Explore opportunities to learn about the Bible
+                                and grow in faith.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        
+        <!-- STUDENT CARE MINISTRY -->
+        <section class="editorial-section" id="student-care">
+            <div class="editorial-inner">
+                <div class="editorial-spread">
+        
+                   <div class="editorial-media">
+                    <div class="editorial-collage" id="studentCareCollage">
+                        <img
+                            src="Images/Ministries/student-care.png"
+                            class="editorial-image"
+                            alt="Student care ministry">
+                    </div>
+                    <p class="editorial-caption"
+                       data-en="A supportive place to grow."
+                       data-zh="安心学习，快乐成长。">
+                        A supportive place to grow.
+                    </p>
+                
+                </div>
+        
+                    <div class="editorial-copy">
+                        <p class="editorial-kicker"
+                           data-en="OUR MINISTRIES · 04"
+                           data-zh="我们的事工 · 04">
+                            OUR MINISTRIES · 04
+                        </p>
+        
+                        <h2 class="editorial-title"
+                            data-en="Care that helps children flourish."
+                            data-zh="用心陪伴，助孩子成长。">
+                            Care that helps children flourish.
+                        </h2>
+        
+                        <p class="editorial-intro"
+                           data-en="Discover our student care programme, activities and registration information."
+                           data-zh="了解学生托管课程、活动及报名详情。">
+                            Discover our student care programme, activities
+                            and registration information.
+                        </p>
+        
+                        <div class="editorial-tabs" role="group"
+                             aria-label="Student care">
+                            <button class="editorial-tab is-active"
+                                    type="button"
+                                    data-ministry="student-care"
+                                    data-panel="programme"
+                                    aria-pressed="true"
+                                    data-en="Programme"
+                                    data-zh="托管课程">
+                                Programme
+                            </button>
+        
+                            <button class="editorial-tab"
+                                    type="button"
+                                    data-ministry="student-care"
+                                    data-panel="activities"
+                                    aria-pressed="false"
+                                    data-en="Activities"
+                                    data-zh="活动">
+                                Activities
+                            </button>
+        
+                            <button class="editorial-tab"
+                                    type="button"
+                                    data-ministry="student-care"
+                                    data-panel="registration"
+                                    aria-pressed="false"
+                                    data-en="Registration"
+                                    data-zh="报名">
+                                Registration
+                            </button>
+                        </div>
+        
+                        <div class="editorial-panel" aria-live="polite">
+                            <p class="panel-eyebrow"
+                               data-panel-eyebrow
+                               data-en="A PLACE TO LEARN"
+                               data-zh="安心学习">
+                                A PLACE TO LEARN
+                            </p>
+        
+                            <h3 data-panel-title
+                                data-en="A supportive place to grow."
+                                data-zh="安心学习，快乐成长。">
+                                A supportive place to grow.
+                            </h3>
+        
+                            <p data-panel-description
+                               data-en="Our centre supports Primary 1 to Primary 6 students from Monday to Friday, 1:30 pm to 6:30 pm."
+                               data-zh="中心为小一至小六学生提供托管服务，开放时间为星期一至星期五，下午1:30至6:30。">
+                                Our centre supports Primary 1 to Primary 6
+                                students from Monday to Friday, 1:30 pm to 6:30 pm.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        
+        <!-- PRAYER & CARE MINISTRY -->
+        <section class="editorial-section" id="prayer-care">
+            <div class="editorial-inner">
+                <div class="editorial-spread">
+        
+                    <div class="editorial-media">
+                    
+                        <div class="editorial-collage" id="prayerCareCollage">
+                            <img
+                                src="Images/Ministries/prayer-care.png"
+                                class="editorial-image"
+                                alt="Prayer and pastoral care ministry">
+                        </div>
+                    
+                        <p class="editorial-caption"
+                           data-en="You are not alone."
+                           data-zh="你并不孤单。">
+                            You are not alone.
+                        </p>
+                    
+                    </div>
+        
+                    <div class="editorial-copy">
+                        <p class="editorial-kicker"
+                           data-en="OUR MINISTRIES · 05"
+                           data-zh="我们的事工 · 05">
+                            OUR MINISTRIES · 05
+                        </p>
+        
+                        <h2 class="editorial-title"
+                            data-en="A community that cares."
+                            data-zh="彼此关怀的群体。">
+                            A community that cares.
+                        </h2>
+        
+                        <p class="editorial-intro"
+                           data-en="Find encouragement, prayer and support through every season of life."
+                           data-zh="在人生不同阶段，寻求祷告、鼓励与支持。">
+                            Find encouragement, prayer and support through
+                            every season of life.
+                        </p>
+        
+                        <div class="editorial-tabs" role="group"
+                             aria-label="Prayer and care">
+                            <button class="editorial-tab is-active"
+                                    type="button"
+                                    data-ministry="prayer-care"
+                                    data-panel="prayer"
+                                    aria-pressed="true"
+                                    data-en="Prayer"
+                                    data-zh="祷告">
+                                Prayer
+                            </button>
+        
+                            <button class="editorial-tab"
+                                    type="button"
+                                    data-ministry="prayer-care"
+                                    data-panel="pastoral-care"
+                                    aria-pressed="false"
+                                    data-en="Pastoral Care"
+                                    data-zh="牧养关怀">
+                                Pastoral Care
+                            </button>
+                        </div>
+        
+                        <div class="editorial-panel" aria-live="polite">
+                            <p class="panel-eyebrow"
+                               data-panel-eyebrow
+                               data-en="YOU ARE NOT ALONE"
+                               data-zh="你并不孤单">
+                                YOU ARE NOT ALONE
+                            </p>
+        
+                            <h3 data-panel-title
+                                data-en="You are not alone."
+                                data-zh="你并不孤单。">
+                                You are not alone.
+                            </h3>
+        
+                            <p data-panel-description
+                               data-en="Discover opportunities to seek prayer and encouragement within the church community."
+                               data-zh="在教会群体中寻求代祷与鼓励。">
+                                Discover opportunities to seek prayer and
+                                encouragement within the church community.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        
+        <!-- OUTREACH & MISSIONS MINISTRY -->
+        <section class="editorial-section" id="outreach">
+            <div class="editorial-inner">
+                <div class="editorial-spread">
+        
+                    <div class="editorial-media">
+                        <div class="editorial-collage layout-one">
+                            <img
+                                src="Images/Ministries/Chinese Migrant Worker (1).jpg"
+                                class="editorial-image"
+                                alt="Outreach and missions at AGPC">
+                        </div>
+                    
+                        <p class="editorial-caption"
+                           data-en="Love in action."
+                           data-zh="以行动实践爱。">
+                            Love in action.
+                        </p>
+                    
+                    </div>
+        
+                    <div class="editorial-copy">
+                        <p class="editorial-kicker"
+                           data-en="OUR MINISTRIES · 06"
+                           data-zh="我们的事工 · 06">
+                            OUR MINISTRIES · 06
+                        </p>
+        
+                        <h2 class="editorial-title"
+                            data-en="Faith beyond our walls."
+                            data-zh="让信仰走出教会。">
+                            Faith beyond our walls.
+                        </h2>
+        
+                        <p class="editorial-intro"
+                           data-en="Share God's love through community care, local outreach and mission partnerships."
+                           data-zh="透过社区关怀、本地外展与宣教伙伴，一同分享上帝的爱。">
+                            Share God's love through community care, local
+                            outreach and mission partnerships.
+                        </p>
+        
+                        <div class="editorial-tabs" role="group"
+                             aria-label="Outreach and missions">
+                            <button class="editorial-tab is-active"
+                                    type="button"
+                                    data-ministry="outreach"
+                                    data-panel="local"
+                                    aria-pressed="true"
+                                    data-en="Local Outreach"
+                                    data-zh="本地外展">
+                                Local Outreach
+                            </button>
+        
+                            <button class="editorial-tab"
+                                    type="button"
+                                    data-ministry="outreach"
+                                    data-panel="missions"
+                                    aria-pressed="false"
+                                    data-en="Missions"
+                                    data-zh="海外宣教">
+                                Missions
+                            </button>
+                        </div>
+        
+                        <div class="editorial-panel" aria-live="polite">
+                            <p class="panel-eyebrow"
+                               data-panel-eyebrow
+                               data-en="SERVE RIGHT WHERE YOU ARE"
+                               data-zh="从身边开始服事">
+                                SERVE RIGHT WHERE YOU ARE
+                            </p>
+        
+                            <h3 data-panel-title
+                                data-en="Serve right where you are."
+                                data-zh="从身边开始服事。">
+                                Serve right where you are.
+                            </h3>
+        
+                            <p data-panel-description
+                               data-en="AGPC supports local community care, gospel outreach and programmes for welcoming newcomers."
+                               data-zh="嘉恩堂参与社区关怀、福音外展，并透过相关事工关怀新朋友。">
+                                AGPC supports local community care, gospel
+                                outreach and programmes for welcoming newcomers.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer mt-5">
+            <div class="container text-center">
+                <p>© Abundant Grace Presbyterian Church</p>
+                <p>
+                    Address: 240 Jalan Kayu, Singapore 799464
+                </p>
+                <p>
+                    Tel: +65 6556 2492 |
+                    Email: <a href="mailto:abundantgrace@agpc.net.sg">abundantgrace@agpc.net.sg</a>
+                </p>
+                <p>
+                    Copyright © 2012 - 2025 Abundant Grace Presbyterian Church.
+                    All Rights Reserved. UEN: T13SS0122H
+                </p>
+                <p>Member of The Presbyterian Church in Singapore</p>
+            </div>
+        </footer>
+
+
+    </body>
+</html>
